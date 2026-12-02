@@ -373,9 +373,12 @@
 </head>
 
 <body>
+
+  <!-- FIRST PAGE -->
   <div class="welcome-screen" id="welcome">
     <div class="invitation-card">
       <div class="card-inner">
+
         <div class="star">✧</div>
         <p class="eyebrow">SEASON'S GREETINGS</p>
 
@@ -384,19 +387,24 @@
 
         <div class="card-decoration">🎄 ✨ 🎁</div>
 
-        <p class="card-date">DECEMBER 18, 2026</p>
+        <!-- UPDATED DATE -->
+        <p class="card-date">DECEMBER 24, 2026</p>
 
         <button class="open-btn" onclick="openInvitation()">
           OPEN INVITATION
         </button>
+
       </div>
     </div>
   </div>
 
+  <!-- SECOND PAGE -->
   <div class="main-screen" id="main">
+
     <div class="snow" id="snow"></div>
 
     <div class="main-content">
+
       <p class="tagline">
         ✨ TOGETHER WE CELEBRATE, TOGETHER WE SHINE ✨
       </p>
@@ -414,10 +422,11 @@
 
       <div class="gold-line"></div>
 
+      <!-- UPDATED EVENT DETAILS -->
       <div class="event-details">
-        <p>📅 December 18, 2026</p>
+        <p>📅 December 24, 2026</p>
         <p>🕔 5:00 PM</p>
-        <p>📍 Bagas Industrial - Conference Room</p>
+        <p>📍 Villaluna Residence</p>
       </div>
 
       <div class="gold-line"></div>
@@ -428,6 +437,7 @@
         happiness, and unforgettable memories.
 
         <br><br>
+
         Your presence will make this celebration
         even more special!
       </p>
@@ -441,6 +451,7 @@
       <p class="footer-text">
         Wishing you joy, peace and love this Christmas!
       </p>
+
     </div>
 
     <button class="music-btn" onclick="toggleMusic()">
@@ -450,33 +461,52 @@
     <button class="back-btn" onclick="goBack()">
       ← Back
     </button>
+
   </div>
 
+  <!-- RSVP MODAL -->
   <div class="modal" id="rsvp-modal">
+
     <div class="modal-content">
-      <button class="close-btn" onclick="closeRSVP()" aria-label="Close RSVP form">×</button>
+
+      <button class="close-btn"
+        onclick="closeRSVP()"
+        aria-label="Close RSVP form">×</button>
+
       <h2>🎄 You're Coming!</h2>
       <p>We'd love to celebrate with you!</p>
 
       <form id="rsvp-form">
-        <input type="text" id="guest-name"
-          placeholder="Your Full Name" required>
+
+        <input
+          type="text"
+          id="guest-name"
+          placeholder="Your Full Name"
+          required
+        >
 
         <select id="attendance" required>
           <option value="">Will you attend?</option>
-          <option value="Yes, I'll be there!">Yes, I'll be there!</option>
-          <option value="Sorry, I can't attend">Sorry, I can't attend</option>
+          <option value="Yes, I'll be there!">
+            Yes, I'll be there!
+          </option>
+          <option value="Sorry, I can't attend">
+            Sorry, I can't attend
+          </option>
         </select>
 
         <button type="submit" class="submit-btn">
           SUBMIT RSVP
         </button>
+
       </form>
 
       <p id="rsvp-message" role="status" aria-live="polite"></p>
+
     </div>
   </div>
 
+  <!-- BACKGROUND MUSIC -->
   <audio id="music" loop>
     <source
       src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
@@ -484,6 +514,7 @@
   </audio>
 
   <script>
+
     function openInvitation() {
       document.getElementById("welcome").style.display = "none";
       document.getElementById("main").style.display = "flex";
@@ -497,6 +528,7 @@
 
       const music = document.getElementById("music");
       music.pause();
+
       document.getElementById("music-label").textContent = "Music On";
 
       window.scrollTo(0, 0);
@@ -557,10 +589,12 @@
       }
     }
 
-    // Close the RSVP modal when clicking its dark backdrop.
+    // Close RSVP modal when clicking outside.
     document.getElementById("rsvp-modal").addEventListener("click", function(e) {
       if (e.target === this) closeRSVP();
     });
+
   </script>
+
 </body>
 </html>
