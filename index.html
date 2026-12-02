@@ -1,1298 +1,1070 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Christmas Party 2026 | Magtangob and Villaluna Family</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#092B2B">
+  <title>Christmas Party 2026 | Magtangob and Villaluna Family</title>
 
-<style>
-:root{
---aqua:#7BCFC1;
---soft-aqua:#B5E5DB;
---deep-teal:#123D3A;
---dark-teal:#092B2B;
---darkest-teal:#071F20;
---pearl:#F3F8F5;
---gold:#D8BD8A;
---light-gold:#E9D9B7;
---muted:#C1DAD4
-}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-font-family:'Cormorant Garamond',serif;
-background:var(--darkest-teal);
-color:var(--pearl);
-overflow-x:hidden
-}
-button{font-family:inherit}
-.hidden{display:none!important}
+  <style>
+    :root {
+      --aqua: #7BCFC1;
+      --soft-aqua: #B5E5DB;
+      --deep-teal: #123D3A;
+      --dark-teal: #092B2B;
+      --darkest-teal: #071F20;
+      --pearl: #F3F8F5;
+      --gold: #D8BD8A;
+      --light-gold: #E9D9B7;
+      --muted: #C1DAD4;
+    }
 
-.snow-container{
-position:fixed;
-inset:0;
-pointer-events:none;
-z-index:20;
-overflow:hidden
-}
-.snowflake{
-position:absolute;
-top:-20px;
-color:white;
-opacity:.7;
-animation:snowfall linear infinite;
-text-shadow:0 0 8px white
-}
-@keyframes snowfall{
-to{transform:translateY(110vh) translateX(35px)}
-}
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-.cover{
-min-height:100vh;
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center;
-padding:30px 20px;
-position:relative;
-background:
-radial-gradient(circle at 50% 35%,rgba(123,207,193,.18),transparent 38%),
-linear-gradient(145deg,var(--darkest-teal),var(--dark-teal),#164B47)
-}
-.cover:before,.cover:after{
-content:"";
-position:absolute;
-width:260px;
-height:260px;
-border:1px solid rgba(216,189,138,.28);
-border-radius:50%
-}
-.cover:before{top:-130px;left:-100px}
-.cover:after{bottom:-150px;right:-100px}
-.cover-content{
-max-width:750px;
-position:relative;
-z-index:2;
-animation:fadeUp 1.5s ease
-}
-.cover-small{
-color:var(--gold);
-font-family:'Playfair Display',serif;
-font-size:12px;
-letter-spacing:7px;
-text-transform:uppercase;
-margin-bottom:28px
-}
-.cover h1{
-font-family:'Playfair Display',serif;
-font-size:clamp(42px,8vw,82px);
-font-weight:400;
-letter-spacing:5px;
-color:var(--pearl);
-line-height:1.15
-}
-.cover-divider{
-width:100px;
-height:1px;
-background:var(--gold);
-margin:30px auto
-}
-.cover-subtitle{
-font-size:clamp(21px,3vw,29px);
-color:var(--soft-aqua);
-margin-bottom:12px
-}
-.cover-description{
-color:var(--muted);
-font-size:19px;
-margin-bottom:38px
-}
-.open-button{
-border:1px solid var(--gold);
-color:var(--darkest-teal);
-background:var(--gold);
-padding:15px 38px;
-font-family:'Playfair Display',serif;
-letter-spacing:3px;
-font-size:12px;
-cursor:pointer;
-transition:.35s
-}
-.open-button:hover{
-background:transparent;
-color:var(--gold);
-transform:translateY(-3px)
-}
+    html {
+      scroll-behavior: smooth;
+    }
 
-.main-page{display:none;animation:fadeUp 1s ease}
-.main-page.active{display:block}
+    body {
+      font-family: 'Cormorant Garamond', serif;
+      background: var(--darkest-teal);
+      color: var(--pearl);
+      overflow-x: hidden;
+    }
 
-.hero{
-min-height:85vh;
-display:flex;
-justify-content:center;
-align-items:center;
-text-align:center;
-padding:90px 20px;
-position:relative;
-background:
-radial-gradient(circle at center,rgba(123,207,193,.15),transparent 55%),
-linear-gradient(160deg,var(--dark-teal),var(--darkest-teal))
-}
-.hero-content{max-width:850px}
-.eyebrow{
-font-family:'Playfair Display',serif;
-color:var(--gold);
-letter-spacing:6px;
-font-size:12px;
-margin-bottom:25px;
-text-transform:uppercase
-}
-.hero h1{
-font-family:'Playfair Display',serif;
-font-size:clamp(42px,7vw,76px);
-font-weight:400;
-color:var(--pearl);
-line-height:1.2
-}
-.hero h2{
-font-size:clamp(23px,4vw,34px);
-font-weight:400;
-color:var(--aqua);
-margin-top:18px
-}
-.hero-line{
-height:1px;
-width:90px;
-background:var(--gold);
-margin:30px auto
-}
-.hero p{
-font-size:21px;
-line-height:1.7;
-color:var(--muted)
-}
-.hero-date{
-color:var(--light-gold)!important;
-margin-top:24px;
-letter-spacing:2px
-}
+    button, a {
+      -webkit-tap-highlight-color: transparent;
+    }
 
-.section{
-padding:90px 20px;
-position:relative
-}
-.section-inner{max-width:1000px;margin:auto}
-.section-heading{
-text-align:center;
-margin-bottom:50px
-}
-.section-heading .eyebrow{margin-bottom:15px}
-.section-heading h2{
-font-family:'Playfair Display',serif;
-font-size:clamp(32px,5vw,48px);
-font-weight:400;
-color:var(--pearl)
-}
-.section-heading p{
-color:var(--muted);
-font-size:19px;
-margin-top:12px
-}
+    button {
+      font-family: inherit;
+    }
 
-.intro-section{background:#0B3030}
-.intro-text{
-text-align:center;
-max-width:760px;
-margin:auto;
-color:var(--muted);
-font-size:22px;
-line-height:1.9
-}
-.intro-text span{color:var(--aqua)}
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-.details-section{
-background:
-radial-gradient(circle at 50% 50%,rgba(123,207,193,.08),transparent 55%),
-var(--darkest-teal)
-}
-.details-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px
-}
-.detail-card{
-text-align:center;
-padding:35px 20px;
-border:1px solid rgba(216,189,138,.35);
-background:rgba(255,255,255,.025);
-transition:.3s
-}
-.detail-card:hover{
-transform:translateY(-5px);
-border-color:var(--aqua);
-background:rgba(123,207,193,.06)
-}
-.detail-icon{font-size:30px;margin-bottom:18px}
-.detail-card h3{
-font-family:'Playfair Display',serif;
-color:var(--gold);
-font-size:21px;
-font-weight:400;
-margin-bottom:12px
-}
-.detail-card p{
-color:var(--muted);
-font-size:20px;
-line-height:1.5
-}
+    #snow-container {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 20;
+      overflow: hidden;
+    }
 
-.message-section{
-background:linear-gradient(145deg,#123D3A,#092B2B);
-text-align:center
-}
-.message-box{
-max-width:760px;
-margin:auto;
-border-top:1px solid rgba(216,189,138,.5);
-border-bottom:1px solid rgba(216,189,138,.5);
-padding:45px 25px
-}
-.message-box p{
-font-size:24px;
-line-height:1.8;
-color:var(--muted)
-}
-.message-box .highlight{color:var(--aqua)}
+    .snowflake {
+      position: absolute;
+      top: -20px;
+      color: white;
+      opacity: 0.7;
+      animation: snowfall linear infinite;
+      text-shadow: 0 0 8px white;
+    }
 
-.questions-section{background:var(--darkest-teal)}
-.quiz-container{
-max-width:720px;
-margin:auto;
-padding:35px;
-border:1px solid rgba(216,189,138,.35);
-background:rgba(255,255,255,.025)
-}
-.quiz-progress{
-color:var(--gold);
-text-align:center;
-font-family:'Playfair Display',serif;
-font-size:13px;
-letter-spacing:2px;
-margin-bottom:25px
-}
-.quiz-question{
-font-family:'Playfair Display',serif;
-color:var(--pearl);
-text-align:center;
-font-size:25px;
-line-height:1.5;
-margin-bottom:28px
-}
-.quiz-options{display:grid;gap:12px}
-.quiz-option{
-width:100%;
-padding:15px 18px;
-text-align:left;
-background:rgba(123,207,193,.05);
-border:1px solid rgba(123,207,193,.3);
-color:var(--pearl);
-font-size:19px;
-cursor:pointer;
-transition:.25s
-}
-.quiz-option:hover:not(:disabled){
-background:rgba(123,207,193,.15);
-border-color:var(--aqua)
-}
-.quiz-option:disabled{cursor:default;opacity:.85}
-.quiz-option.correct{
-border-color:#7BCF91;
-background:rgba(123,207,145,.15)
-}
-.quiz-option.wrong{
-border-color:#D88A8A;
-background:rgba(216,138,138,.12)
-}
-.quiz-feedback{
-min-height:35px;
-text-align:center;
-margin-top:22px;
-font-size:19px;
-color:var(--aqua)
-}
-.quiz-next,.quiz-retry{
-display:block;
-margin:20px auto 0;
-background:var(--gold);
-color:var(--darkest-teal);
-border:1px solid var(--gold);
-padding:12px 30px;
-font-size:13px;
-letter-spacing:2px;
-cursor:pointer;
-transition:.3s
-}
-.quiz-next:hover,.quiz-retry:hover{
-background:transparent;
-color:var(--gold)
-}
-.quiz-result{text-align:center;display:none}
-.quiz-result h3{
-font-family:'Playfair Display',serif;
-font-size:32px;
-color:var(--gold);
-margin-bottom:15px
-}
-.quiz-result p{
-font-size:21px;
-color:var(--muted);
-line-height:1.7
-}
+    @keyframes snowfall {
+      to {
+        transform: translateY(110vh) translateX(40px) rotate(360deg);
+      }
+    }
 
-.reminders-section{background:#0B3030}
-.reminder-grid{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:25px
-}
-.reminder-card{
-padding:35px;
-border:1px solid rgba(216,189,138,.35);
-background:rgba(255,255,255,.025)
-}
-.reminder-card h3{
-font-family:'Playfair Display',serif;
-font-weight:400;
-font-size:26px;
-color:var(--gold);
-margin-bottom:25px
-}
-.reminder-card ul{list-style:none}
-.reminder-card li{
-color:var(--muted);
-font-size:20px;
-line-height:1.6;
-padding:12px 0;
-border-bottom:1px solid rgba(193,218,212,.12)
-}
-.reminder-card li:last-child{border-bottom:none}
-.reminder-card li:before{
-content:"✦";
-color:var(--aqua);
-margin-right:12px
-}
+    /* COVER */
 
-.wishlist-section{
-background:
-radial-gradient(circle at center,rgba(123,207,193,.08),transparent 60%),
-#071F20
-}
-.wishlist-container{
-max-width:950px;
-margin:auto;
-padding:25px;
-border:1px solid rgba(216,189,138,.4);
-background:rgba(255,255,255,.025)
-}
-.wishlist-note{
-color:var(--muted);
-font-size:18px;
-margin-top:20px;
-text-align:center;
-line-height:1.6
-}
-.wishlist-button{
-display:inline-block;
-margin-top:25px;
-padding:15px 35px;
-background:var(--gold);
-border:1px solid var(--gold);
-color:var(--darkest-teal);
-text-decoration:none;
-font-family:'Playfair Display',serif;
-font-size:12px;
-letter-spacing:2px;
-transition:.3s
-}
-.wishlist-button:hover{
-background:transparent;
-color:var(--gold);
-transform:translateY(-3px)
-}
+    #cover {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 30px 20px;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 35%, rgba(123,207,193,0.17), transparent 40%),
+        linear-gradient(145deg, #123D3A, #071F20 75%);
+    }
 
-.closing-section{
-min-height:75vh;
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center;
-background:
-radial-gradient(ellipse at center,rgba(123,207,193,.15),transparent 60%),
-linear-gradient(145deg,#123D3A,#071F20);
-padding:100px 20px
-}
-.closing-content{max-width:800px;position:relative}
-.closing-content .eyebrow{margin-bottom:25px}
-.closing-content h2{
-font-family:'Playfair Display',serif;
-font-size:clamp(40px,7vw,70px);
-font-weight:400;
-color:var(--pearl);
-line-height:1.2
-}
-.closing-divider{
-width:100px;
-height:1px;
-background:var(--gold);
-margin:30px auto
-}
-.closing-date{
-font-size:23px;
-color:var(--aqua);
-letter-spacing:2px;
-line-height:1.7
-}
-.closing-venue{
-font-size:21px;
-color:var(--muted);
-margin-top:8px
-}
-.closing-message{
-font-family:'Playfair Display',serif;
-color:var(--light-gold);
-font-size:clamp(20px,3vw,27px);
-margin-top:45px;
-line-height:1.6
-}
-.closing-footer{
-color:var(--muted);
-font-size:19px;
-margin-top:18px
-}
+    #cover::before,
+    #cover::after {
+      content: "";
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      border: 1px solid rgba(216,189,138,0.25);
+      border-radius: 50%;
+      pointer-events: none;
+    }
 
-footer{
-text-align:center;
-background:#061B1B;
-padding:35px 20px;
-color:var(--muted);
-font-size:17px
-}
-footer span{color:var(--gold)}
+    #cover::before {
+      width: 420px;
+      height: 420px;
+    }
 
-.back-button{
-position:fixed;
-bottom:25px;
-left:25px;
-z-index:30;
-background:rgba(9,43,43,.9);
-border:1px solid var(--gold);
-color:var(--gold);
-padding:11px 18px;
-font-size:12px;
-letter-spacing:1px;
-cursor:pointer;
-transition:.3s
-}
-.back-button:hover{
-background:var(--gold);
-color:var(--darkest-teal)
-}
-.music-button{
-position:fixed;
-bottom:25px;
-right:25px;
-z-index:30;
-background:rgba(9,43,43,.9);
-border:1px solid var(--aqua);
-color:var(--aqua);
-padding:11px 17px;
-font-size:12px;
-cursor:pointer;
-transition:.3s
-}
-.music-button:hover{
-background:var(--aqua);
-color:var(--darkest-teal)
-}
-@keyframes fadeUp{
-from{opacity:0;transform:translateY(25px)}
-to{opacity:1;transform:translateY(0)}
-}
+    #cover::after {
+      width: 500px;
+      height: 500px;
+    }
 
-/* COUNTDOWN */
-.countdown-section{
-background:linear-gradient(145deg,#0B3030,#071F20);
-text-align:center;
-padding:75px 20px
-}
-.countdown-wrap{max-width:850px;margin:auto}
-.countdown-grid{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:14px;
-margin:32px auto 18px
-}
-.countdown-unit{
-padding:22px 10px;
-border:1px solid rgba(216,189,138,.45);
-background:rgba(255,255,255,.035)
-}
-.countdown-number{
-display:block;
-font-family:'Playfair Display',serif;
-font-size:clamp(34px,6vw,58px);
-line-height:1.15;
-color:var(--aqua);
-font-variant-numeric:tabular-nums
-}
-.countdown-label{
-display:block;
-margin-top:9px;
-font-family:'Playfair Display',serif;
-font-size:11px;
-letter-spacing:3px;
-color:var(--gold);
-text-transform:uppercase
-}
-.countdown-caption{
-font-size:19px;
-color:var(--muted);
-line-height:1.7
-}
-.countdown-finished{
-font-family:'Playfair Display',serif;
-font-size:clamp(25px,4vw,38px);
-color:var(--gold);
-line-height:1.5
-}
+    .cover-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+      animation: fadeUp 1.5s ease;
+    }
 
-@media(max-width:700px){
-.details-grid,.reminder-grid{grid-template-columns:1fr}
-.section{padding:70px 18px}
-.quiz-container{padding:25px 18px}
-.message-box p{font-size:21px}
-.wishlist-container{padding:12px}
-.wishlist-button{padding:13px 22px;font-size:11px}
-.back-button,.music-button{
-bottom:15px;
-padding:10px 12px;
-font-size:11px
-}
-.back-button{left:12px}
-.music-button{right:12px}
-.closing-section{min-height:65vh}
-}
-@media(max-width:520px){
-.countdown-grid{gap:8px}
-.countdown-unit{padding:17px 5px}
-.countdown-label{font-size:9px;letter-spacing:1px}
-}
-</style>
+    .cover-small {
+      color: var(--gold);
+      letter-spacing: 6px;
+      text-transform: uppercase;
+      font-size: 13px;
+      margin-bottom: 28px;
+    }
+
+    .cover-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(42px, 9vw, 82px);
+      line-height: 1.1;
+      color: var(--pearl);
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .cover-title span {
+      color: var(--aqua);
+      display: block;
+      font-style: italic;
+    }
+
+    .cover-subtitle {
+      font-size: clamp(20px, 4vw, 27px);
+      color: var(--muted);
+      margin: 25px 0 35px;
+      line-height: 1.5;
+    }
+
+    .cover-decoration {
+      color: var(--gold);
+      font-size: 25px;
+      letter-spacing: 15px;
+      margin: 25px 0;
+    }
+
+    .primary-btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--darkest-teal);
+      border: 1px solid var(--gold);
+      padding: 15px 35px;
+      font-size: 13px;
+      letter-spacing: 3px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .primary-btn:hover {
+      background: transparent;
+      color: var(--gold);
+      transform: translateY(-3px);
+    }
+
+    /* MAIN CONTENT */
+
+    #main-content {
+      display: none;
+      animation: fadeUp 1s ease;
+    }
+
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 100px 20px 80px;
+      background:
+        radial-gradient(circle at 50% 40%, rgba(123,207,193,0.15), transparent 45%),
+        linear-gradient(180deg, var(--dark-teal), var(--darkest-teal));
+      position: relative;
+    }
+
+    .hero-content {
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      color: var(--gold);
+      font-size: 13px;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(40px, 8vw, 75px);
+      font-weight: 500;
+      line-height: 1.15;
+      margin-bottom: 25px;
+    }
+
+    .hero h1 span {
+      display: block;
+      color: var(--aqua);
+      font-style: italic;
+    }
+
+    .hero-description {
+      font-size: clamp(20px, 3vw, 26px);
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .gold-line {
+      width: 75px;
+      height: 1px;
+      background: var(--gold);
+      margin: 30px auto;
+    }
+
+    .hero-family {
+      color: var(--gold);
+      letter-spacing: 3px;
+      font-size: 15px;
+      text-transform: uppercase;
+      margin-top: 30px;
+    }
+
+    /* GENERAL SECTIONS */
+
+    section.content-section {
+      padding: 85px 20px;
+      position: relative;
+    }
+
+    .section-inner {
+      max-width: 1050px;
+      margin: auto;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-heading .eyebrow {
+      margin-bottom: 15px;
+    }
+
+    .section-heading h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 6vw, 48px);
+      font-weight: 500;
+      color: var(--pearl);
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 20px;
+      margin-top: 12px;
+    }
+
+    /* EVENT DETAILS */
+
+    .details-section {
+      background: #0B302F;
+    }
+
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .detail-card {
+      text-align: center;
+      padding: 35px 20px;
+      border: 1px solid rgba(216,189,138,0.35);
+      background: rgba(255,255,255,0.025);
+      transition: 0.3s;
+    }
+
+    .detail-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--aqua);
+    }
+
+    .detail-icon {
+      font-size: 32px;
+      margin-bottom: 18px;
+    }
+
+    .detail-card h3 {
+      color: var(--gold);
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .detail-card p {
+      color: var(--muted);
+      font-size: 20px;
+      line-height: 1.5;
+    }
+
+    /* COUNTDOWN */
+
+    .countdown-section {
+      text-align: center;
+      background:
+        radial-gradient(circle at center, rgba(123,207,193,0.12), transparent 60%),
+        var(--darkest-teal);
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+      max-width: 650px;
+      margin: 40px auto 0;
+    }
+
+    .countdown-box {
+      border: 1px solid rgba(216,189,138,0.45);
+      padding: 25px 10px;
+      background: rgba(255,255,255,0.025);
+    }
+
+    .countdown-number {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(30px, 6vw, 48px);
+      color: var(--aqua);
+    }
+
+    .countdown-label {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 11px;
+    }
+
+    #countdown-message {
+      color: var(--aqua);
+      font-size: 25px;
+      margin-top: 30px;
+    }
+
+    /* SPECIAL MESSAGE */
+
+    .message-section {
+      background: #0B302F;
+      text-align: center;
+    }
+
+    .message-box {
+      max-width: 780px;
+      margin: auto;
+      border-top: 1px solid var(--gold);
+      border-bottom: 1px solid var(--gold);
+      padding: 40px 20px;
+    }
+
+    .message-box p {
+      color: var(--muted);
+      font-size: clamp(21px, 4vw, 27px);
+      line-height: 1.8;
+    }
+
+    .message-box .signature {
+      color: var(--gold);
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      margin-top: 25px;
+      font-size: 25px;
+    }
+
+    /* CHRISTMAS EXCHANGE GIFT */
+
+    .wishlist-section {
+      text-align: center;
+      background:
+        radial-gradient(circle at center, rgba(123,207,193,0.13), transparent 60%),
+        var(--darkest-teal);
+    }
+
+    .wishlist-card {
+      max-width: 750px;
+      margin: auto;
+      border: 1px solid rgba(216,189,138,0.5);
+      padding: 45px 25px;
+      background: rgba(255,255,255,0.025);
+    }
+
+    .wishlist-icon {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .wishlist-card h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(30px, 6vw, 43px);
+      font-weight: 500;
+      color: var(--gold);
+      margin-bottom: 15px;
+    }
+
+    .wishlist-card > p {
+      color: var(--muted);
+      font-size: 21px;
+      line-height: 1.6;
+    }
+
+    .wishlist-note {
+      margin: 25px auto;
+      padding: 22px;
+      max-width: 570px;
+      border-left: 2px solid var(--aqua);
+      background: rgba(123,207,193,0.07);
+      color: var(--pearl) !important;
+    }
+
+    .wishlist-secret {
+      color: var(--gold) !important;
+      font-style: italic;
+      margin: 20px 0;
+    }
+
+    .wishlist-button {
+      display: inline-block;
+      margin-top: 12px;
+      background: var(--gold);
+      color: var(--darkest-teal);
+      padding: 16px 25px;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      transition: 0.3s;
+    }
+
+    .wishlist-button:hover {
+      background: var(--aqua);
+      transform: translateY(-3px);
+    }
+
+    /* CLOSING */
+
+    .closing-section {
+      min-height: 75vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 90px 20px;
+      background:
+        radial-gradient(circle at center, rgba(123,207,193,0.15), transparent 50%),
+        linear-gradient(180deg, #0B302F, #071F20);
+    }
+
+    .closing-content {
+      max-width: 750px;
+    }
+
+    .closing-content h2 {
+      color: var(--gold);
+      font-size: 13px;
+      letter-spacing: 6px;
+      font-weight: normal;
+      margin-bottom: 25px;
+    }
+
+    .closing-content h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(40px, 8vw, 65px);
+      font-weight: 500;
+      color: var(--pearl);
+      line-height: 1.2;
+    }
+
+    .closing-details {
+      color: var(--aqua);
+      font-size: 22px;
+      line-height: 1.8;
+      margin-top: 30px;
+    }
+
+    .closing-tagline {
+      color: var(--light-gold);
+      font-size: 21px;
+      font-style: italic;
+      margin-top: 30px;
+    }
+
+    .closing-final {
+      color: var(--muted);
+      font-size: 20px;
+      margin-top: 25px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      background: #051819;
+      color: var(--muted);
+      font-size: 16px;
+      letter-spacing: 1px;
+    }
+
+    /* FLOATING CONTROLS */
+
+    .floating-controls {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 30;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .control-btn {
+      background: rgba(9,43,43,0.95);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 12px 15px;
+      font-size: 11px;
+      letter-spacing: 1px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .control-btn:hover {
+      background: var(--gold);
+      color: var(--darkest-teal);
+    }
+
+    #back-button {
+      display: none;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 700px) {
+      .details-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .countdown-grid {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 380px;
+      }
+
+      section.content-section {
+        padding: 65px 18px;
+      }
+
+      .floating-controls {
+        right: 10px;
+        bottom: 10px;
+      }
+
+      .control-btn {
+        padding: 10px 12px;
+        font-size: 10px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<div class="snow-container" id="snowContainer"></div>
-
-<section class="cover" id="cover">
-<div class="cover-content">
-<p class="cover-small">A Season of Joy &amp; Togetherness</p>
-<h1>SEASON'S<br>GREETINGS</h1>
-<div class="cover-divider"></div>
-<p class="cover-subtitle">You are invited to our</p>
-<p class="cover-description">Year-End Christmas Party!</p>
-<button class="open-button" onclick="openInvitation()">OPEN INVITATION</button>
-</div>
-</section>
-
-<main class="main-page" id="mainPage">
-
-<section class="hero">
-<div class="hero-content">
-<p class="eyebrow">The Most Wonderful Time of the Year</p>
-<h1>Christmas Party 2026</h1>
-<h2>A Celebration of Family, Love &amp; Joy</h2>
-<div class="hero-line"></div>
-<p>Let us gather, celebrate, and create beautiful memories as we welcome another season of love and togetherness.</p>
-<p class="hero-date">DECEMBER 24, 2026 &nbsp; | &nbsp; 6:00 PM</p>
-</div>
-</section>
-
-<!-- COUNTDOWN SECTION -->
-<section class="section countdown-section" id="countdown">
-<div class="countdown-wrap">
-<div class="section-heading">
-<p class="eyebrow">The Excitement Is Building</p>
-<h2>Countdown to Christmas! 🎄</h2>
-<p>Our family celebration is getting closer.</p>
-</div>
-
-<div class="countdown-grid" id="countdownGrid" aria-live="polite">
-<div class="countdown-unit">
-<span class="countdown-number" id="countDays">00</span>
-<span class="countdown-label">Days</span>
-</div>
-<div class="countdown-unit">
-<span class="countdown-number" id="countHours">00</span>
-<span class="countdown-label">Hours</span>
-</div>
-<div class="countdown-unit">
-<span class="countdown-number" id="countMinutes">00</span>
-<span class="countdown-label">Minutes</span>
-</div>
-<div class="countdown-unit">
-<span class="countdown-number" id="countSeconds">00</span>
-<span class="countdown-label">Seconds</span>
-</div>
-</div>
-
-<p class="countdown-caption" id="countdownCaption">
-Until December 24, 2026 · 6:00 PM · Villaluna Residence
-</p>
-</div>
-</section>
-
-<section class="section intro-section">
-<div class="section-inner">
-<div class="section-heading">
-<p class="eyebrow">A Special Invitation</p>
-<h2>Christmas Is Better Together</h2>
-</div>
-<p class="intro-text">
-Christmas is not just about gifts, decorations, or celebrations.
-It is about the people who make every moment meaningful.
-This season, let us take a moment to reconnect, laugh, share stories,
-and celebrate the blessing of being <span>one family.</span>
-We look forward to celebrating this special day with everyone!
-</p>
-</div>
-</section>
-
-<section class="section details-section">
-<div class="section-inner">
-<div class="section-heading">
-<p class="eyebrow">Save the Date</p>
-<h2>Event Details</h2>
-<p>Mark your calendars for our family celebration.</p>
-</div>
-<div class="details-grid">
-<div class="detail-card">
-<div class="detail-icon">✧</div>
-<h3>Date</h3>
-<p>December 24, 2026</p>
-</div>
-<div class="detail-card">
-<div class="detail-icon">◷</div>
-<h3>Time</h3>
-<p>6:00 PM</p>
-</div>
-<div class="detail-card">
-<div class="detail-icon">⌖</div>
-<h3>Venue</h3>
-<p>Villaluna Residence</p>
-</div>
-</div>
-</div>
-</section>
-
-<section class="section message-section">
-<div class="section-inner">
-<div class="section-heading">
-<p class="eyebrow">A Message from the Family</p>
-<h2>More Than Just a Celebration</h2>
-</div>
-<div class="message-box">
-<p>
-No matter how busy life gets or how far we may be,
-Christmas reminds us that
-<span class="highlight">family will always be home.</span>
-<br><br>
-Let us make this celebration special with laughter, love,
-good food, and unforgettable memories.
-</p>
-</div>
-</div>
-</section>
-
-<section class="section questions-section" id="questions">
-<div class="section-inner">
-<div class="section-heading">
-<p class="eyebrow">A Little Christmas Fun</p>
-<h2>Christmas Questions</h2>
-<p>Let's see how well you know Christmas!</p>
-</div>
-
-<div class="quiz-container" id="quizContainer">
-<div id="quizContent">
-<div class="quiz-progress" id="quizProgress">QUESTION 1 OF 5</div>
-<h3 class="quiz-question" id="quizQuestion"></h3>
-<div class="quiz-options" id="quizOptions"></div>
-<div class="quiz-feedback" id="quizFeedback"></div>
-<button class="quiz-next hidden" id="quizNext" onclick="nextQuestion()">NEXT QUESTION</button>
-</div>
-
-<div class="quiz-result" id="quizResult">
-<h3>Well Done!</h3>
-<p id="quizScore"></p>
-<p style="margin-top:15px;">Christmas is always more fun when we celebrate together!</p>
-<button class="quiz-retry" onclick="restartQuiz()">TRY AGAIN</button>
-</div>
-</div>
-</div>
-</section>
-
-<section class="section reminders-section" id="reminders">
-<div class="section-inner">
-<div class="section-heading">
-<p class="eyebrow">Before the Celebration</p>
-<h2>A Few Friendly Reminders</h2>
-<p>Let's make our family gathering extra special.</p>
-</div>
-
-<div class="reminder-grid">
-<div class="reminder-card">
-<h3>🎁 Things to Bring</h3>
-<ul>
-<li>Your exchange gift, if applicable</li>
-<li>Food or drinks assigned to you, if any</li>
-<li>Extra clothes for your comfort</li>
-<li>Your camera or phone for pictures</li>
-<li>Your biggest smile and Christmas spirit!</li>
-</ul>
-</div>
-
-<div class="reminder-card">
-<h3>✨ Event Guidelines</h3>
-<ul>
-<li>Please arrive on time so we can enjoy every activity.</li>
-<li>Let's keep the venue clean and organized.</li>
-<li>Participate and enjoy the games and activities.</li>
-<li>Respect everyone and spread positive energy.</li>
-<li>Most importantly, let's have fun and enjoy our family time!</li>
-</ul>
-</div>
-</div>
-</div>
-</section>
-
-<section class="section wishlist-section" id="wishlist">
-<div class="section-inner">
-<div class="section-heading">
-<p class="eyebrow">A Little Christmas Surprise</p>
-<h2>Christmas Wishlist 🎁</h2>
-<p>Want to know what everyone wishes for this Christmas?</p>
-</div>
-
-<div class="wishlist-container">
-<p class="wishlist-note">
-Take a peek at our Christmas Wishlist and discover something special for your loved ones!
-</p>
-<div style="text-align:center;">
-<a class="wishlist-button"
-href="https://docs.google.com/spreadsheets/d/1wORbZkW_Em_RwZgIL3jhnKixJvKGL5-bTnJ9B2qI6kc/edit?usp=sharing"
-target="_blank"
-rel="noopener noreferrer">
-🎁 VIEW CHRISTMAS WISHLIST
-</a>
-</div>
-</div>
-</div>
-</section>
-
-<section class="closing-section" id="closing">
-<div class="closing-content">
-<p class="eyebrow">A Christmas Celebration</p>
-<h2>See You on<br>Christmas!</h2>
-<div class="closing-divider"></div>
-<p class="closing-date">December 24, 2026 · 6:00 PM</p>
-<p class="closing-venue">Villaluna Residence</p>
-<p class="closing-message">One Family. One Celebration.<br>Endless Memories.</p>
-<p class="closing-footer">Let the Christmas memories begin! 🎄</p>
-</div>
-</section>
-
-<footer>
-<p>Made with <span>♥</span> for our family.</p>
-<p style="margin-top:8px;">Christmas Party 2026 · Magtangob and Villaluna Family</p>
-</footer>
-
-</main>
-
-<button class="back-button hidden" id="backButton" onclick="backToCover()">← BACK</button>
-<button class="music-button hidden" id="musicButton" onclick="toggleMusic()">♫ MUSIC: OFF</button>
-
-<audio id="backgroundMusic" preload="none"></audio>
-
-<script>
-
-/* ==========================================
-   LIVE COUNTDOWN
-   December 24, 2026 at 6:00 PM
-   Philippines Time (UTC+8)
-========================================== */
-
-const christmasPartyDate =
-new Date("2026-12-24T18:00:00+08:00").getTime();
-
-function updateCountdown(){
-
-const now = Date.now();
-const distance = christmasPartyDate - now;
-const caption = document.getElementById("countdownCaption");
-
-if(distance <= 0){
-
-document.getElementById("countdownGrid").innerHTML =
-'<p class="countdown-finished" style="grid-column:1/-1">🎄 The celebration is here! Merry Christmas! 🎄</p>';
-
-caption.textContent =
-"December 24, 2026 · Villaluna Residence";
-
-return;
-}
-
-const days = Math.floor(distance / 86400000);
-const hours = Math.floor((distance % 86400000) / 3600000);
-const minutes = Math.floor((distance % 3600000) / 60000);
-const seconds = Math.floor((distance % 60000) / 1000);
+  <div id="snow-container"></div>
 
-document.getElementById("countDays").textContent =
-String(days).padStart(2,"0");
+  <!-- CHRISTMAS COVER -->
+  <div id="cover">
+    <div class="cover-content">
 
-document.getElementById("countHours").textContent =
-String(hours).padStart(2,"0");
+      <p class="cover-small">Magtangob and Villaluna Family</p>
 
-document.getElementById("countMinutes").textContent =
-String(minutes).padStart(2,"0");
+      <div class="cover-decoration">✦ ❄ ✦</div>
 
-document.getElementById("countSeconds").textContent =
-String(seconds).padStart(2,"0");
+      <h1 class="cover-title">
+        SEASON'S
+        <span>GREETINGS</span>
+      </h1>
 
-}
+      <div class="gold-line"></div>
 
-updateCountdown();
-setInterval(updateCountdown,1000);
+      <p class="cover-subtitle">
+        You are invited to our<br>
+        Year-End Christmas Party!
+      </p>
 
+      <div class="cover-decoration">✧ 🎄 ✧</div>
 
-/* ==========================================
-   FOUR-TRACK CHRISTMAS PLAYLIST SHUFFLE
+      <button class="primary-btn" onclick="openInvitation()">
+        OPEN INVITATION
+      </button>
 
-   Keep all four MP3 files in the same folder
-   as this index.html.
-========================================== */
+    </div>
+  </div>
 
-const playlist = [
+  <!-- MAIN INVITATION -->
+  <main id="main-content">
 
-{ title: "Christmas Music", src: "christmas-music.mp3" },
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
 
-{ title: "Paskong Masaya", src: "01_Paskong_Masaya.mp3" },
+        <p class="eyebrow">You're Invited</p>
 
-{ title: "Bituin ng Pasko", src: "02_Bituin_ng_Pasko.mp3" },
+        <h1>
+          A Christmas
+          <span>Celebration</span>
+        </h1>
 
-{ title: "Pasko sa Baryo", src: "03_Pasko_sa_Baryo.mp3" }
+        <div class="gold-line"></div>
 
-];
+        <p class="hero-description">
+          Let us celebrate the most wonderful time of the year
+          with laughter, love, food, and unforgettable memories.
+        </p>
 
-const music = document.getElementById("backgroundMusic");
-const musicButton = document.getElementById("musicButton");
+        <p class="hero-family">
+          Magtangob and Villaluna Family
+        </p>
 
-let musicPlaying = false;
-let currentTrackIndex = -1;
-let triedTracks = new Set();
+      </div>
+    </section>
 
+    <!-- EVENT DETAILS -->
+    <section class="content-section details-section">
+      <div class="section-inner">
 
-function chooseRandomTrack(){
+        <div class="section-heading">
+          <p class="eyebrow">Mark Your Calendar</p>
+          <h2>Event Details</h2>
+          <p>Save the date and celebrate with us!</p>
+        </div>
 
-if(playlist.length === 1) return 0;
+        <div class="details-grid">
 
-let candidates = playlist
-.map((_,i)=>i)
-.filter(i=>i !== currentTrackIndex && !triedTracks.has(i));
+          <div class="detail-card">
+            <div class="detail-icon">🎄</div>
+            <h3>Date</h3>
+            <p>December 24, 2026</p>
+          </div>
 
-if(!candidates.length){
+          <div class="detail-card">
+            <div class="detail-icon">🕕</div>
+            <h3>Time</h3>
+            <p>6:00 PM</p>
+          </div>
 
-triedTracks.clear();
+          <div class="detail-card">
+            <div class="detail-icon">📍</div>
+            <h3>Venue</h3>
+            <p>Villaluna Residence</p>
+          </div>
 
-candidates = playlist
-.map((_,i)=>i)
-.filter(i=>i !== currentTrackIndex);
+        </div>
+      </div>
+    </section>
 
-}
+    <!-- COUNTDOWN -->
+    <section class="content-section countdown-section">
+      <div class="section-inner">
 
-const chosen =
-candidates[Math.floor(Math.random()*candidates.length)];
+        <div class="section-heading">
+          <p class="eyebrow">The Excitement Begins</p>
+          <h2>Countdown to Christmas!</h2>
+          <p>Every second brings us closer to our celebration.</p>
+        </div>
+
+        <div class="countdown-grid">
+
+          <div class="countdown-box">
+            <span class="countdown-number" id="days">00</span>
+            <span class="countdown-label">Days</span>
+          </div>
+
+          <div class="countdown-box">
+            <span class="countdown-number" id="hours">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+
+          <div class="countdown-box">
+            <span class="countdown-number" id="minutes">00</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
 
-triedTracks.add(chosen);
+          <div class="countdown-box">
+            <span class="countdown-number" id="seconds">00</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
 
-return chosen;
+        </div>
+
+        <p id="countdown-message"></p>
 
-}
+      </div>
+    </section>
 
+    <!-- SPECIAL MESSAGE -->
+    <section class="content-section message-section">
+      <div class="section-inner">
 
-function loadRandomTrack(autoplay = false){
+        <div class="section-heading">
+          <p class="eyebrow">A Season of Giving</p>
+          <h2>A Special Message</h2>
+        </div>
 
-currentTrackIndex = chooseRandomTrack();
+        <div class="message-box">
 
-const track = playlist[currentTrackIndex];
+          <p>
+            Christmas is more than just presents, decorations,
+            and celebrations. It is about family, togetherness,
+            gratitude, and the beautiful memories we create
+            with the people who matter most.
+          </p>
 
-music.src = track.src;
-music.load();
+          <p style="margin-top:20px;">
+            Let's make this Christmas another unforgettable
+            chapter in our family's story!
+          </p>
 
-if(autoplay){
+          <div class="signature">
+            With love, Magtangob and Villaluna Family
+          </div>
 
-music.play().then(()=>{
+        </div>
+      </div>
+    </section>
 
-musicPlaying = true;
-musicButton.textContent = "♫ MUSIC: ON";
+    <!-- CHRISTMAS EXCHANGE GIFT -->
+    <section class="content-section wishlist-section">
+      <div class="section-inner">
 
-}).catch(()=>{
+        <div class="section-heading">
+          <p class="eyebrow">A Little Something Special</p>
+          <h2>Let's Make Gift-Giving Fun!</h2>
+        </div>
 
-musicPlaying = false;
-musicButton.textContent = "♫ MUSIC: OFF";
+        <div class="wishlist-card">
 
-alert("The music could not play. Please check that the MP3 files are in the same folder as index.html.");
+          <div class="wishlist-icon">🎁</div>
 
-});
+          <h2>Christmas Exchange Gift</h2>
 
-}
+          <p>
+            It's time to make our Christmas gift exchange
+            more exciting and mysterious!
+          </p>
 
-}
+          <p class="wishlist-note">
+            Before submitting your wishlist, create your own
+            unique codename. Please use your codename instead
+            of your real name to keep your identity anonymous.
+            Then, list your 3 wishlist items so your exchange
+            gift partner will have an idea of what you'd love
+            to receive!
+          </p>
 
+          <p class="wishlist-secret">
+            Remember: Keep your codename a secret! 🤫
+          </p>
 
-function toggleMusic(){
+          <a
+            class="wishlist-button"
+            href="https://docs.google.com/spreadsheets/d/1wORbZkW_Em_RwZgIL3jhnKixJvKGL5-bTnJ9B2qI6kc/edit?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer">
+            🎁 SUBMIT YOUR 3 WISHLIST ITEMS
+          </a>
 
-if(!musicPlaying){
+        </div>
+      </div>
+    </section>
 
-if(!music.src || music.readyState === 0){
-loadRandomTrack(false);
-}
+    <!-- CLOSING -->
+    <section class="closing-section">
+      <div class="closing-content">
 
-music.play().then(()=>{
+        <h2>A CHRISTMAS CELEBRATION</h2>
 
-musicPlaying = true;
-musicButton.textContent = "♫ MUSIC: ON";
+        <h3>See You on<br>Christmas!</h3>
 
-}).catch(()=>{
+        <div class="gold-line"></div>
 
-musicPlaying = false;
-musicButton.textContent = "♫ MUSIC: OFF";
+        <p class="closing-details">
+          December 24, 2026 · 6:00 PM<br>
+          Villaluna Residence
+        </p>
 
-alert("Please make sure the playlist MP3 files are in the same folder as index.html.");
+        <p class="closing-tagline">
+          One Family. One Celebration. Endless Memories.
+        </p>
 
-});
+        <p class="closing-final">
+          Let the Christmas memories begin! 🎄
+        </p>
 
-}else{
+      </div>
+    </section>
 
-music.pause();
+    <!-- FOOTER -->
+    <footer>
+      Christmas Party 2026 · Magtangob and Villaluna Family
+    </footer>
 
-musicPlaying = false;
-musicButton.textContent = "♫ MUSIC: OFF";
+  </main>
 
-}
+  <!-- FLOATING CONTROLS -->
+  <div class="floating-controls">
 
-}
+    <button class="control-btn" id="music-button" onclick="toggleMusic()">
+      ♫ MUSIC: OFF
+    </button>
 
+    <button class="control-btn" id="back-button" onclick="goBack()">
+      ↑ BACK TO TOP
+    </button>
 
-music.addEventListener("ended",()=>{
+  </div>
 
-if(musicPlaying){
-loadRandomTrack(true);
-}
+  <!-- AUDIO PLAYER -->
+  <audio id="christmas-audio" preload="none"></audio>
 
-});
+  <script>
 
+    /* =====================================
+       INVITATION NAVIGATION
+    ===================================== */
 
-music.addEventListener("error",()=>{
+    function openInvitation() {
+      document.getElementById("cover").style.display = "none";
+      document.getElementById("main-content").style.display = "block";
+      document.getElementById("back-button").style.display = "block";
 
-if(!musicPlaying) return;
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    }
 
-if(triedTracks.size < playlist.length){
+    function goBack() {
+      document.getElementById("main-content").style.display = "none";
+      document.getElementById("cover").style.display = "flex";
+      document.getElementById("back-button").style.display = "none";
 
-loadRandomTrack(true);
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    }
 
-}else{
 
-musicPlaying = false;
-musicButton.textContent = "♫ MUSIC: OFF";
+    /* =====================================
+       CHRISTMAS COUNTDOWN
+       December 24, 2026 - 6:00 PM
+       Philippines Time (UTC+8)
+    ===================================== */
 
-alert("No playable music files were found. Check the MP3 filenames in your website folder.");
+    const christmasPartyDate =
+      new Date("2026-12-24T18:00:00+08:00").getTime();
 
-}
+    function updateCountdown() {
+      const now = Date.now();
+      const distance = christmasPartyDate - now;
 
-});
+      if (distance <= 0) {
+        document.getElementById("days").textContent = "00";
+        document.getElementById("hours").textContent = "00";
+        document.getElementById("minutes").textContent = "00";
+        document.getElementById("seconds").textContent = "00";
 
+        document.getElementById("countdown-message").textContent =
+          "The celebration is here! Merry Christmas! 🎄";
 
-/* Select a random track when the page loads.
-   Playback waits for the visitor's click. */
+        return;
+      }
 
-loadRandomTrack(false);
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
 
+      const hours = Math.floor(
+        (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+      );
 
-/* ==========================================
-   INVITATION NAVIGATION
-========================================== */
+      const minutes = Math.floor(
+        (distance % (1000 * 60 * 60)) / (1000 * 60)
+      );
 
-function openInvitation(){
+      const seconds = Math.floor(
+        (distance % (1000 * 60)) / 1000
+      );
 
-document.getElementById("cover").style.display = "none";
+      document.getElementById("days").textContent =
+        String(days).padStart(2, "0");
 
-document.getElementById("mainPage").classList.add("active");
+      document.getElementById("hours").textContent =
+        String(hours).padStart(2, "0");
 
-document.getElementById("backButton").classList.remove("hidden");
+      document.getElementById("minutes").textContent =
+        String(minutes).padStart(2, "0");
 
-document.getElementById("musicButton").classList.remove("hidden");
+      document.getElementById("seconds").textContent =
+        String(seconds).padStart(2, "0");
+    }
 
-window.scrollTo({top:0,behavior:"smooth"});
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
 
-}
 
+    /* =====================================
+       CHRISTMAS MUSIC PLAYLIST
+    ===================================== */
 
-function backToCover(){
+    const playlist = [
+      "christmas-music.mp3",
+      "01_Paskong_Masaya.mp3",
+      "02_Bituin_ng_Pasko.mp3",
+      "03_Pasko_sa_Baryo.mp3"
+    ];
 
-document.getElementById("mainPage").classList.remove("active");
+    const audio = document.getElementById("christmas-audio");
+    const musicButton = document.getElementById("music-button");
 
-document.getElementById("cover").style.display = "flex";
+    let musicOn = false;
+    let currentTrack = -1;
 
-document.getElementById("backButton").classList.add("hidden");
+    function getRandomTrack() {
+      if (playlist.length <= 1) return 0;
 
-document.getElementById("musicButton").classList.add("hidden");
+      let newTrack;
 
-window.scrollTo({top:0,behavior:"smooth"});
+      do {
+        newTrack = Math.floor(Math.random() * playlist.length);
+      } while (newTrack === currentTrack);
 
-}
+      return newTrack;
+    }
 
+    function loadRandomTrack() {
+      currentTrack = getRandomTrack();
+      audio.src = playlist[currentTrack];
+      audio.load();
+    }
 
-/* ==========================================
-   SNOW ANIMATION
-========================================== */
+    async function playMusic() {
+      if (!audio.src) {
+        loadRandomTrack();
+      }
 
-const snowContainer =
-document.getElementById("snowContainer");
+      try {
+        await audio.play();
 
-function createSnow(){
+        musicOn = true;
+        musicButton.textContent = "♫ MUSIC: ON";
 
-const snowflake = document.createElement("div");
+      } catch (error) {
+        musicOn = false;
+        musicButton.textContent = "♫ MUSIC: OFF";
 
-snowflake.className = "snowflake";
-snowflake.textContent = "❄";
+        console.log("Music playback could not start:", error);
+      }
+    }
 
-snowflake.style.left = Math.random()*100 + "%";
+    function toggleMusic() {
+      if (musicOn) {
+        audio.pause();
+        musicOn = false;
+        musicButton.textContent = "♫ MUSIC: OFF";
+      } else {
+        playMusic();
+      }
+    }
 
-snowflake.style.fontSize =
-(Math.random()*10+8) + "px";
+    audio.addEventListener("ended", function() {
+      if (musicOn) {
+        loadRandomTrack();
+        playMusic();
+      }
+    });
 
-snowflake.style.opacity =
-Math.random()*.6+.2;
+    audio.addEventListener("error", function() {
+      musicOn = false;
+      musicButton.textContent = "♫ MUSIC: OFF";
 
-const duration = Math.random()*8+7;
+      console.log("Unable to load music file:", audio.src);
+    });
 
-snowflake.style.animationDuration = duration + "s";
+    // Select a random track on page load.
+    // Playback starts after the visitor presses MUSIC.
+    loadRandomTrack();
 
-snowContainer.appendChild(snowflake);
 
-setTimeout(()=>{
-snowflake.remove();
-},duration*1000);
+    /* =====================================
+       ANIMATED SNOWFALL
+    ===================================== */
 
-}
+    const snowContainer =
+      document.getElementById("snow-container");
 
-setInterval(createSnow,250);
+    for (let i = 0; i < 45; i++) {
+      const snowflake = document.createElement("div");
 
+      snowflake.className = "snowflake";
+      snowflake.textContent = "❄";
 
-/* ==========================================
-   CHRISTMAS QUIZ
-========================================== */
+      snowflake.style.left = Math.random() * 100 + "%";
 
-const questions = [
+      snowflake.style.fontSize =
+        (Math.random() * 10 + 8) + "px";
 
-{
-question:"What date is Christmas celebrated every year?",
-options:["December 24","December 25","December 31","January 1"],
-answer:1,
-explanation:"Correct! Christmas Day is celebrated on December 25."
-},
+      snowflake.style.opacity =
+        Math.random() * 0.6 + 0.2;
 
-{
-question:"What color is traditionally associated with Christmas?",
-options:["Purple and Pink","Blue and Orange","Red and Green","Black and White"],
-answer:2,
-explanation:"That's right! Red and green are classic Christmas colors."
-},
+      snowflake.style.animationDuration =
+        (Math.random() * 10 + 8) + "s";
 
-{
-question:"What do people traditionally place on top of a Christmas tree?",
-options:["A Star or Angel","A Bell","A Gift Box","A Snowman"],
-answer:0,
-explanation:"Correct! A star or angel is traditionally placed on top."
-},
+      snowflake.style.animationDelay =
+        (Math.random() * 10) + "s";
 
-{
-question:"Which character is known for delivering presents on Christmas Eve?",
-options:["The Easter Bunny","Santa Claus","The Tooth Fairy","Jack Frost"],
-answer:1,
-explanation:"Ho ho ho! Santa Claus is the correct answer."
-},
+      snowContainer.appendChild(snowflake);
+    }
 
-{
-question:"What is the best part of celebrating Christmas?",
-options:["Expensive Gifts","Decorations Only","Being Together with Family","Shopping"],
-answer:2,
-explanation:"Absolutely! Christmas is all about love and togetherness."
-}
-
-];
-
-
-let currentQuestion = 0;
-let score = 0;
-let answered = false;
-
-
-function loadQuestion(){
-
-answered = false;
-
-const question = questions[currentQuestion];
-
-document.getElementById("quizProgress").textContent =
-`QUESTION ${currentQuestion+1} OF ${questions.length}`;
-
-document.getElementById("quizQuestion").textContent =
-question.question;
-
-document.getElementById("quizFeedback").textContent = "";
-
-document.getElementById("quizNext").classList.add("hidden");
-
-const optionsContainer =
-document.getElementById("quizOptions");
-
-optionsContainer.innerHTML = "";
-
-question.options.forEach((option,index)=>{
-
-const button = document.createElement("button");
-
-button.className = "quiz-option";
-button.textContent = option;
-
-button.addEventListener("click",()=>{
-selectAnswer(index);
-});
-
-optionsContainer.appendChild(button);
-
-});
-
-}
-
-
-function selectAnswer(selectedIndex){
-
-if(answered) return;
-
-answered = true;
-
-const question = questions[currentQuestion];
-
-const options = document.querySelectorAll(".quiz-option");
-
-const feedback = document.getElementById("quizFeedback");
-
-options.forEach((button,index)=>{
-
-button.disabled = true;
-
-if(index === question.answer){
-button.classList.add("correct");
-}
-
-if(index === selectedIndex && selectedIndex !== question.answer){
-button.classList.add("wrong");
-}
-
-});
-
-
-if(selectedIndex === question.answer){
-
-score++;
-
-feedback.textContent =
-"✓ Correct! " + question.explanation;
-
-}else{
-
-feedback.textContent =
-"Not quite! " + question.explanation;
-
-}
-
-
-const nextButton =
-document.getElementById("quizNext");
-
-nextButton.textContent =
-currentQuestion === questions.length-1
-? "SEE MY SCORE"
-: "NEXT QUESTION";
-
-nextButton.classList.remove("hidden");
-
-}
-
-
-function nextQuestion(){
-
-currentQuestion++;
-
-if(currentQuestion < questions.length){
-
-loadQuestion();
-
-}else{
-
-showResult();
-
-}
-
-}
-
-
-function showResult(){
-
-document.getElementById("quizContent").style.display = "none";
-
-document.getElementById("quizResult").style.display = "block";
-
-document.getElementById("quizScore").textContent =
-`You got ${score} out of ${questions.length} correct!`;
-
-}
-
-
-function restartQuiz(){
-
-currentQuestion = 0;
-score = 0;
-
-document.getElementById("quizContent").style.display = "block";
-
-document.getElementById("quizResult").style.display = "none";
-
-loadQuestion();
-
-}
-
-
-loadQuestion();
-
-</script>
+  </script>
 
 </body>
 </html>
