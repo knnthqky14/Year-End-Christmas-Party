@@ -1,1287 +1,1204 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Christmas Party 2026 | You're Invited!</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --green: #102b20;
-      --deep-green: #081b14;
-      --light-green: #1d4935;
-      --gold: #d7b66b;
-      --light-gold: #f1dfaa;
-      --cream: #f8f1df;
-      --white: #fffaf0;
-      --muted: #c9c1ad;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      min-height: 100vh;
-      background: var(--deep-green);
-      color: var(--cream);
-      font-family: 'Cormorant Garamond', serif;
-      overflow-x: hidden;
-    }
-
-    button, input, textarea {
-      font: inherit;
-    }
-
-    button {
-      cursor: pointer;
-    }
-
-    .hidden {
-      display: none !important;
-    }
-
-    /* SNOW */
-
-    #snow-container {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      overflow: hidden;
-      z-index: 20;
-    }
-
-    .snowflake {
-      position: absolute;
-      top: -20px;
-      color: white;
-      opacity: 0.75;
-      animation: snowfall linear infinite;
-      user-select: none;
-    }
-
-    @keyframes snowfall {
-      to {
-        transform: translateY(110vh) rotate(360deg);
-      }
-    }
-
-    /* COVER PAGE */
-
-    .cover-page {
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      padding: 30px 18px;
-      position: relative;
-      background:
-        radial-gradient(circle at 50% 20%, rgba(39, 90, 62, 0.55), transparent 45%),
-        linear-gradient(145deg, #0b2118, #173b2b 55%, #07170f);
-    }
-
-    .cover-decoration {
-      position: absolute;
-      color: var(--gold);
-      opacity: 0.65;
-      font-size: 35px;
-    }
-
-    .decoration-one {
-      top: 8%;
-      left: 9%;
-    }
-
-    .decoration-two {
-      top: 15%;
-      right: 10%;
-    }
-
-    .decoration-three {
-      bottom: 12%;
-      left: 13%;
-    }
-
-    .decoration-four {
-      bottom: 9%;
-      right: 12%;
-    }
-
-    .cover-card {
-      width: 100%;
-      max-width: 650px;
-      padding: 55px 28px;
-      text-align: center;
-      border: 1px solid rgba(215, 182, 107, 0.7);
-      outline: 1px solid rgba(215, 182, 107, 0.25);
-      outline-offset: 8px;
-      background: rgba(6, 25, 17, 0.75);
-      box-shadow: 0 20px 70px rgba(0,0,0,0.35);
-      position: relative;
-      z-index: 2;
-    }
-
-    .cover-star {
-      color: var(--gold);
-      font-size: 28px;
-      margin-bottom: 18px;
-    }
-
-    .cover-small {
-      font-family: 'Playfair Display', serif;
-      letter-spacing: 5px;
-      color: var(--light-gold);
-      font-size: 12px;
-      margin-bottom: 25px;
-    }
-
-    .cover-card h1 {
-      font-family: 'Playfair Display', serif;
-      color: var(--gold);
-      font-size: clamp(38px, 8vw, 65px);
-      line-height: 1.1;
-      font-weight: 500;
-    }
-
-    .cover-subtitle {
-      font-size: 24px;
-      margin: 20px 0 30px;
-      color: var(--white);
-    }
-
-    .cover-divider {
-      width: 90px;
-      height: 1px;
-      background: var(--gold);
-      margin: 25px auto;
-    }
-
-    .cover-details {
-      font-size: 20px;
-      line-height: 1.7;
-      color: var(--light-gold);
-    }
-
-    .open-button {
-      margin-top: 35px;
-      padding: 14px 35px;
-      background: var(--gold);
-      color: var(--deep-green);
-      border: none;
-      letter-spacing: 2px;
-      font-family: 'Playfair Display', serif;
-      font-size: 13px;
-      transition: 0.3s;
-    }
-
-    .open-button:hover {
-      background: var(--light-gold);
-      transform: translateY(-3px);
-      box-shadow: 0 8px 25px rgba(215,182,107,0.2);
-    }
-
-    /* MAIN INVITATION */
-
-    .invitation-page {
-      display: none;
-      min-height: 100vh;
-      background:
-        radial-gradient(circle at 50% 0%, rgba(38, 83, 57, 0.4), transparent 40%),
-        linear-gradient(180deg, #102b20, #07180f);
-    }
-
-    .invitation-page.active {
-      display: block;
-      animation: fadeIn 0.8s ease;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-
-    .main-header {
-      min-height: 85vh;
-      padding: 90px 20px 70px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      position: relative;
-      border-bottom: 1px solid rgba(215,182,107,0.25);
-    }
-
-    .eyebrow {
-      color: var(--gold);
-      letter-spacing: 5px;
-      font-size: 13px;
-      margin-bottom: 25px;
-      font-family: 'Playfair Display', serif;
-    }
-
-    .main-header h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(42px, 9vw, 82px);
-      line-height: 1.1;
-      font-weight: 500;
-      color: var(--gold);
-    }
-
-    .main-header h2 {
-      font-size: clamp(22px, 4vw, 32px);
-      font-weight: 400;
-      color: var(--white);
-      margin-top: 20px;
-    }
-
-    .header-divider {
-      height: 1px;
-      width: 100px;
-      background: var(--gold);
-      margin: 30px auto;
-    }
-
-    .header-description {
-      max-width: 570px;
-      font-size: 21px;
-      line-height: 1.6;
-      color: var(--muted);
-    }
-
-    .scroll-indicator {
-      margin-top: 55px;
-      color: var(--gold);
-      letter-spacing: 3px;
-      font-size: 12px;
-      animation: float 2s ease-in-out infinite;
-    }
-
-    @keyframes float {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(8px); }
-    }
-
-    /* NAVIGATION */
-
-    .top-controls {
-      position: sticky;
-      top: 0;
-      z-index: 15;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 12px 20px;
-      background: rgba(5, 22, 14, 0.94);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid rgba(215,182,107,0.2);
-    }
-
-    .control-button {
-      background: transparent;
-      border: 1px solid rgba(215,182,107,0.6);
-      color: var(--light-gold);
-      padding: 9px 15px;
-      font-size: 13px;
-      transition: 0.3s;
-    }
-
-    .control-button:hover {
-      background: var(--gold);
-      color: var(--deep-green);
-    }
-
-    /* GENERAL SECTIONS */
-
-    .section {
-      max-width: 1000px;
-      margin: auto;
-      padding: 85px 22px;
-      text-align: center;
-    }
-
-    .section-label {
-      color: var(--gold);
-      font-size: 12px;
-      letter-spacing: 4px;
-      font-family: 'Playfair Display', serif;
-      margin-bottom: 15px;
-    }
-
-    .section h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(32px, 6vw, 48px);
-      color: var(--gold);
-      font-weight: 500;
-      margin-bottom: 20px;
-    }
-
-    .section-intro {
-      max-width: 650px;
-      margin: 0 auto 35px;
-      color: var(--muted);
-      font-size: 20px;
-      line-height: 1.6;
-    }
-
-    /* EVENT DETAILS */
-
-    .event-card {
-      max-width: 750px;
-      margin: 35px auto 0;
-      padding: 38px 25px;
-      border: 1px solid rgba(215,182,107,0.55);
-      background: rgba(255,255,255,0.035);
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 25px;
-    }
-
-    .event-detail {
-      padding: 10px;
-    }
-
-    .event-icon {
-      font-size: 30px;
-      margin-bottom: 15px;
-    }
-
-    .event-detail h3 {
-      color: var(--gold);
-      font-family: 'Playfair Display', serif;
-      font-size: 17px;
-      font-weight: 500;
-      margin-bottom: 8px;
-    }
-
-    .event-detail p {
-      color: var(--white);
-      font-size: 19px;
-      line-height: 1.4;
-    }
-
-    /* MESSAGE */
-
-    .message-section {
-      background: rgba(0,0,0,0.15);
-      border-top: 1px solid rgba(215,182,107,0.15);
-      border-bottom: 1px solid rgba(215,182,107,0.15);
-    }
-
-    .message-quote {
-      max-width: 700px;
-      margin: auto;
-      font-size: 26px;
-      line-height: 1.7;
-      color: var(--cream);
-      font-style: italic;
-    }
-
-    .message-signature {
-      margin-top: 25px;
-      color: var(--gold);
-      letter-spacing: 2px;
-      font-size: 15px;
-    }
-
-    /* QUESTIONS */
-
-    .questions-section {
-      background:
-        radial-gradient(circle at 50% 50%, rgba(29,73,53,0.3), transparent 70%);
-    }
-
-    .question-list {
-      max-width: 750px;
-      margin: 35px auto 0;
-      text-align: left;
-    }
-
-    .question-card {
-      border: 1px solid rgba(215,182,107,0.4);
-      background: rgba(255,255,255,0.035);
-      margin-bottom: 18px;
-      padding: 22px;
-      transition: 0.3s;
-    }
-
-    .question-card:hover {
-      border-color: var(--gold);
-      background: rgba(255,255,255,0.06);
-    }
-
-    .question-number {
-      color: var(--gold);
-      letter-spacing: 2px;
-      font-size: 12px;
-      margin-bottom: 10px;
-    }
-
-    .question-card h3 {
-      color: var(--white);
-      font-family: 'Playfair Display', serif;
-      font-size: 21px;
-      font-weight: 500;
-      margin-bottom: 18px;
-    }
-
-    .answer-options {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-
-    .answer-button {
-      border: 1px solid rgba(215,182,107,0.4);
-      color: var(--cream);
-      background: transparent;
-      padding: 12px;
-      text-align: left;
-      font-size: 17px;
-      transition: 0.2s;
-    }
-
-    .answer-button:hover {
-      border-color: var(--gold);
-      background: rgba(215,182,107,0.12);
-    }
-
-    .answer-button.correct {
-      background: rgba(53,130,77,0.3);
-      border-color: #77c58c;
-      color: #b8f0c5;
-    }
-
-    .answer-button.wrong {
-      background: rgba(160,50,50,0.2);
-      border-color: #d77b7b;
-      color: #ffc1c1;
-    }
-
-    .answer-feedback {
-      min-height: 25px;
-      margin-top: 13px;
-      color: var(--light-gold);
-      font-size: 16px;
-    }
-
-    .quiz-result {
-      margin-top: 25px;
-      color: var(--gold);
-      font-size: 21px;
-    }
-
-    .reset-quiz {
-      margin-top: 20px;
-      background: transparent;
-      border: 1px solid var(--gold);
-      color: var(--gold);
-      padding: 10px 22px;
-      display: none;
-    }
-
-    .reset-quiz:hover {
-      background: var(--gold);
-      color: var(--deep-green);
-    }
-
-    /* REMINDERS */
-
-    .reminders-section {
-      background: rgba(0,0,0,0.15);
-      border-top: 1px solid rgba(215,182,107,0.2);
-      border-bottom: 1px solid rgba(215,182,107,0.2);
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas Party 2026 | Villaluna Family</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --aqua: #7BCFC1;
+    --soft-aqua: #B5E5DB;
+    --deep-teal: #123D3A;
+    --dark-teal: #092B2B;
+    --darkest-teal: #071F20;
+    --pearl: #F3F8F5;
+    --gold: #D8BD8A;
+    --light-gold: #E9D9B7;
+    --muted: #C1DAD4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Cormorant Garamond', serif;
+    background: var(--darkest-teal);
+    color: var(--pearl);
+    overflow-x: hidden;
+}
+
+button {
+    font-family: inherit;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* SNOW */
+
+.snow-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 20;
+    overflow: hidden;
+}
+
+.snowflake {
+    position: absolute;
+    top: -20px;
+    color: white;
+    opacity: .7;
+    animation: snowfall linear infinite;
+    text-shadow: 0 0 8px white;
+}
+
+@keyframes snowfall {
+    to {
+        transform: translateY(110vh) translateX(35px);
+    }
+}
+
+/* COVER PAGE */
+
+.cover {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+    position: relative;
+    background:
+        radial-gradient(circle at 50% 35%, rgba(123,207,193,.18), transparent 38%),
+        linear-gradient(145deg, var(--darkest-teal), var(--dark-teal), #164B47);
+}
+
+.cover::before,
+.cover::after {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border: 1px solid rgba(216,189,138,.28);
+    border-radius: 50%;
+}
+
+.cover::before {
+    top: -130px;
+    left: -100px;
+}
+
+.cover::after {
+    bottom: -150px;
+    right: -100px;
+}
+
+.cover-content {
+    max-width: 750px;
+    position: relative;
+    z-index: 2;
+    animation: fadeUp 1.5s ease;
+}
+
+.cover-small {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 12px;
+    letter-spacing: 7px;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+}
+
+.cover h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 8vw, 82px);
+    font-weight: 400;
+    letter-spacing: 5px;
+    color: var(--pearl);
+    line-height: 1.15;
+}
+
+.cover-divider {
+    width: 100px;
+    height: 1px;
+    background: var(--gold);
+    margin: 30px auto;
+}
+
+.cover-subtitle {
+    font-size: clamp(21px, 3vw, 29px);
+    color: var(--soft-aqua);
+    margin-bottom: 12px;
+}
+
+.cover-description {
+    color: var(--muted);
+    font-size: 19px;
+    margin-bottom: 38px;
+}
+
+.open-button {
+    border: 1px solid var(--gold);
+    color: var(--darkest-teal);
+    background: var(--gold);
+    padding: 15px 38px;
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 3px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: .35s;
+}
+
+.open-button:hover {
+    background: transparent;
+    color: var(--gold);
+    transform: translateY(-3px);
+}
+
+/* MAIN INVITATION */
+
+.main-page {
+    display: none;
+    animation: fadeUp 1s ease;
+}
+
+.main-page.active {
+    display: block;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 90px 20px;
+    position: relative;
+    background:
+        radial-gradient(circle at center, rgba(123,207,193,.15), transparent 55%),
+        linear-gradient(160deg, var(--dark-teal), var(--darkest-teal));
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.eyebrow {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    letter-spacing: 6px;
+    font-size: 12px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 7vw, 76px);
+    font-weight: 400;
+    color: var(--pearl);
+    line-height: 1.2;
+}
+
+.hero h2 {
+    font-size: clamp(23px, 4vw, 34px);
+    font-weight: 400;
+    color: var(--aqua);
+    margin-top: 18px;
+}
+
+.hero-line {
+    height: 1px;
+    width: 90px;
+    background: var(--gold);
+    margin: 30px auto;
+}
+
+.hero p {
+    font-size: 21px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+.hero-date {
+    color: var(--light-gold) !important;
+    margin-top: 24px;
+    letter-spacing: 2px;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 90px 20px;
+    position: relative;
+}
+
+.section-inner {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading .eyebrow {
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 400;
+    color: var(--pearl);
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 19px;
+    margin-top: 12px;
+}
+
+.intro-section {
+    background: #0B3030;
+}
+
+.intro-text {
+    text-align: center;
+    max-width: 760px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 22px;
+    line-height: 1.9;
+}
+
+.intro-text span {
+    color: var(--aqua);
+}
+
+/* EVENT DETAILS */
+
+.details-section {
+    background:
+        radial-gradient(circle at 50% 50%, rgba(123,207,193,.08), transparent 55%),
+        var(--darkest-teal);
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.detail-card {
+    text-align: center;
+    padding: 35px 20px;
+    border: 1px solid rgba(216,189,138,.35);
+    background: rgba(255,255,255,.025);
+    transition: .3s;
+}
+
+.detail-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--aqua);
+    background: rgba(123,207,193,.06);
+}
+
+.detail-icon {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.detail-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 21px;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.detail-card p {
+    color: var(--muted);
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+/* SPECIAL MESSAGE */
+
+.message-section {
+    background: linear-gradient(145deg, #123D3A, #092B2B);
+    text-align: center;
+}
+
+.message-box {
+    max-width: 760px;
+    margin: auto;
+    border-top: 1px solid rgba(216,189,138,.5);
+    border-bottom: 1px solid rgba(216,189,138,.5);
+    padding: 45px 25px;
+}
+
+.message-box p {
+    font-size: 24px;
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+.message-box .highlight {
+    color: var(--aqua);
+}
+
+/* QUESTIONS */
+
+.questions-section {
+    background: var(--darkest-teal);
+}
+
+.quiz-container {
+    max-width: 720px;
+    margin: auto;
+    padding: 35px;
+    border: 1px solid rgba(216,189,138,.35);
+    background: rgba(255,255,255,.025);
+}
+
+.quiz-progress {
+    color: var(--gold);
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.quiz-question {
+    font-family: 'Playfair Display', serif;
+    color: var(--pearl);
+    text-align: center;
+    font-size: 25px;
+    line-height: 1.5;
+    margin-bottom: 28px;
+}
+
+.quiz-options {
+    display: grid;
+    gap: 12px;
+}
+
+.quiz-option {
+    width: 100%;
+    padding: 15px 18px;
+    text-align: left;
+    background: rgba(123,207,193,.05);
+    border: 1px solid rgba(123,207,193,.3);
+    color: var(--pearl);
+    font-size: 19px;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.quiz-option:hover:not(:disabled) {
+    background: rgba(123,207,193,.15);
+    border-color: var(--aqua);
+}
+
+.quiz-option:disabled {
+    cursor: default;
+    opacity: .85;
+}
+
+.quiz-option.correct {
+    border-color: #7BCF91;
+    background: rgba(123,207,145,.15);
+}
+
+.quiz-option.wrong {
+    border-color: #D88A8A;
+    background: rgba(216,138,138,.12);
+}
+
+.quiz-feedback {
+    min-height: 35px;
+    text-align: center;
+    margin-top: 22px;
+    font-size: 19px;
+    color: var(--aqua);
+}
+
+.quiz-next,
+.quiz-retry {
+    display: block;
+    margin: 20px auto 0;
+    background: var(--gold);
+    color: var(--darkest-teal);
+    border: 1px solid var(--gold);
+    padding: 12px 30px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.quiz-next:hover,
+.quiz-retry:hover {
+    background: transparent;
+    color: var(--gold);
+}
+
+.quiz-result {
+    text-align: center;
+    display: none;
+}
+
+.quiz-result h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.quiz-result p {
+    font-size: 21px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+/* REMINDERS */
+
+.reminders-section {
+    background: #0B3030;
+}
+
+.reminder-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.reminder-card {
+    padding: 35px;
+    border: 1px solid rgba(216,189,138,.35);
+    background: rgba(255,255,255,.025);
+}
+
+.reminder-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 26px;
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+.reminder-card ul {
+    list-style: none;
+}
+
+.reminder-card li {
+    color: var(--muted);
+    font-size: 20px;
+    line-height: 1.6;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(193,218,212,.12);
+}
+
+.reminder-card li:last-child {
+    border-bottom: none;
+}
+
+.reminder-card li::before {
+    content: "✦";
+    color: var(--aqua);
+    margin-right: 12px;
+}
+
+/* CLOSING SECTION */
+
+.closing-section {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at center, rgba(123,207,193,.15), transparent 60%),
+        linear-gradient(145deg, #123D3A, #071F20);
+    padding: 100px 20px;
+}
+
+.closing-content {
+    max-width: 800px;
+    position: relative;
+}
+
+.closing-content .eyebrow {
+    margin-bottom: 25px;
+}
+
+.closing-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 7vw, 70px);
+    font-weight: 400;
+    color: var(--pearl);
+    line-height: 1.2;
+}
+
+.closing-divider {
+    width: 100px;
+    height: 1px;
+    background: var(--gold);
+    margin: 30px auto;
+}
+
+.closing-date {
+    font-size: 23px;
+    color: var(--aqua);
+    letter-spacing: 2px;
+    line-height: 1.7;
+}
+
+.closing-venue {
+    font-size: 21px;
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+.closing-message {
+    font-family: 'Playfair Display', serif;
+    color: var(--light-gold);
+    font-size: clamp(20px, 3vw, 27px);
+    margin-top: 45px;
+    line-height: 1.6;
+}
+
+.closing-footer {
+    color: var(--muted);
+    font-size: 19px;
+    margin-top: 18px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    background: #061B1B;
+    padding: 35px 20px;
+    color: var(--muted);
+    font-size: 17px;
+}
+
+footer span {
+    color: var(--gold);
+}
+
+/* CONTROLS */
+
+.back-button {
+    position: fixed;
+    bottom: 25px;
+    left: 25px;
+    z-index: 30;
+    background: rgba(9,43,43,.9);
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 11px 18px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.back-button:hover {
+    background: var(--gold);
+    color: var(--darkest-teal);
+}
+
+.music-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 30;
+    background: rgba(9,43,43,.9);
+    border: 1px solid var(--aqua);
+    color: var(--aqua);
+    padding: 11px 17px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.music-button:hover {
+    background: var(--aqua);
+    color: var(--darkest-teal);
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .details-grid {
+        grid-template-columns: 1fr;
     }
 
     .reminder-grid {
-      max-width: 850px;
-      margin: 35px auto 0;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 20px;
-      text-align: left;
-    }
-
-    .reminder-card {
-      padding: 28px;
-      border: 1px solid rgba(215,182,107,0.45);
-      background: rgba(255,255,255,0.035);
-    }
-
-    .reminder-card h3 {
-      color: var(--gold);
-      font-family: 'Playfair Display', serif;
-      font-size: 23px;
-      font-weight: 500;
-      margin-bottom: 20px;
-    }
-
-    .reminder-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      color: var(--cream);
-      font-size: 19px;
-      line-height: 1.45;
-      margin: 15px 0;
-    }
-
-    .reminder-item span {
-      color: var(--gold);
-    }
-
-    /* RSVP */
-
-    .rsvp-section {
-      padding-bottom: 100px;
-    }
-
-    .rsvp-button {
-      background: var(--gold);
-      color: var(--deep-green);
-      border: none;
-      padding: 15px 42px;
-      font-family: 'Playfair Display', serif;
-      letter-spacing: 2px;
-      font-size: 14px;
-      margin-top: 15px;
-      transition: 0.3s;
-    }
-
-    .rsvp-button:hover {
-      background: var(--light-gold);
-      transform: translateY(-3px);
-    }
-
-    /* RSVP MODAL */
-
-    .modal {
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 50;
-      background: rgba(0,0,0,0.8);
-      padding: 20px;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .modal.active {
-      display: flex;
-    }
-
-    .modal-content {
-      width: 100%;
-      max-width: 470px;
-      max-height: 90vh;
-      overflow-y: auto;
-      background: #102b20;
-      border: 1px solid var(--gold);
-      padding: 35px 25px;
-      position: relative;
-      text-align: center;
-    }
-
-    .modal-content h2 {
-      color: var(--gold);
-      font-family: 'Playfair Display', serif;
-      font-size: 32px;
-      margin-bottom: 12px;
-    }
-
-    .modal-content p {
-      color: var(--muted);
-      font-size: 18px;
-      margin-bottom: 22px;
-    }
-
-    .close-modal {
-      position: absolute;
-      top: 10px;
-      right: 15px;
-      background: none;
-      border: none;
-      color: var(--gold);
-      font-size: 28px;
-    }
-
-    .rsvp-form {
-      text-align: left;
-    }
-
-    .rsvp-form label {
-      display: block;
-      color: var(--light-gold);
-      font-size: 16px;
-      margin: 14px 0 6px;
-    }
-
-    .rsvp-form input,
-    .rsvp-form select,
-    .rsvp-form textarea {
-      width: 100%;
-      padding: 12px;
-      background: rgba(255,255,255,0.08);
-      border: 1px solid rgba(215,182,107,0.4);
-      color: white;
-      outline: none;
-      font-size: 16px;
-    }
-
-    .rsvp-form select option {
-      background: var(--green);
-    }
-
-    .rsvp-form textarea {
-      resize: vertical;
-      min-height: 80px;
-    }
-
-    .submit-button {
-      width: 100%;
-      margin-top: 22px;
-      padding: 13px;
-      background: var(--gold);
-      color: var(--deep-green);
-      border: none;
-      font-family: 'Playfair Display', serif;
-      letter-spacing: 1px;
-    }
-
-    .submit-button:hover {
-      background: var(--light-gold);
-    }
-
-    .success-message {
-      display: none;
-      color: var(--light-gold);
-      font-size: 20px;
-      line-height: 1.6;
-      padding: 20px 0;
-    }
-
-    /* FOOTER */
-
-    footer {
-      text-align: center;
-      padding: 30px 15px;
-      border-top: 1px solid rgba(215,182,107,0.25);
-      color: var(--muted);
-      font-size: 16px;
-    }
-
-    footer span {
-      color: var(--gold);
-    }
-
-    @media (max-width: 650px) {
-      .cover-card {
-        padding: 45px 20px;
-      }
-
-      .event-card {
         grid-template-columns: 1fr;
-        gap: 15px;
-      }
+    }
 
-      .event-detail {
-        border-bottom: 1px solid rgba(215,182,107,0.2);
-        padding-bottom: 20px;
-      }
+    .section {
+        padding: 70px 18px;
+    }
 
-      .event-detail:last-child {
-        border-bottom: none;
-      }
+    .quiz-container {
+        padding: 25px 18px;
+    }
 
-      .reminder-grid {
-        grid-template-columns: 1fr;
-      }
+    .message-box p {
+        font-size: 21px;
+    }
 
-      .answer-options {
-        grid-template-columns: 1fr;
-      }
-
-      .section {
-        padding: 65px 18px;
-      }
-
-      .main-header {
-        min-height: 75vh;
-      }
-
-      .top-controls {
+    .back-button,
+    .music-button {
+        bottom: 15px;
         padding: 10px 12px;
-      }
-
-      .control-button {
-        padding: 8px 10px;
-        font-size: 12px;
-      }
+        font-size: 11px;
     }
-  </style>
+
+    .back-button {
+        left: 12px;
+    }
+
+    .music-button {
+        right: 12px;
+    }
+
+    .closing-section {
+        min-height: 65vh;
+    }
+}
+</style>
 </head>
 
 <body>
 
-  <div id="snow-container"></div>
+<div class="snow-container" id="snowContainer"></div>
 
-  <!-- COVER PAGE -->
-  <section class="cover-page" id="coverPage">
+<!-- COVER PAGE -->
+<section class="cover" id="cover">
+    <div class="cover-content">
+        <p class="cover-small">A Season of Joy & Togetherness</p>
 
-    <div class="cover-decoration decoration-one">✦</div>
-    <div class="cover-decoration decoration-two">❄</div>
-    <div class="cover-decoration decoration-three">✧</div>
-    <div class="cover-decoration decoration-four">❄</div>
+        <h1>SEASON'S<br>GREETINGS</h1>
 
-    <div class="cover-card">
-      <div class="cover-star">✦ ❄ ✦</div>
+        <div class="cover-divider"></div>
 
-      <p class="cover-small">A SEASON OF JOY AND GIVING</p>
+        <p class="cover-subtitle">
+            You are invited to our
+        </p>
 
-      <h1>Season's<br>Greetings</h1>
+        <p class="cover-description">
+            Year-End Christmas Party!
+        </p>
 
-      <div class="cover-divider"></div>
-
-      <p class="cover-subtitle">
-        You are invited to our<br>
-        <strong>Year-End Christmas Party!</strong>
-      </p>
-
-      <div class="cover-details">
-        December 24, 2026<br>
-        5:00 PM<br>
-        Villaluna Residence
-      </div>
-
-      <button class="open-button" onclick="openInvitation()">
-        OPEN INVITATION ✨
-      </button>
+        <button class="open-button" onclick="openInvitation()">
+            OPEN INVITATION
+        </button>
     </div>
-  </section>
+</section>
 
-  <!-- MAIN INVITATION PAGE -->
-  <main class="invitation-page" id="invitationPage">
+<!-- MAIN INVITATION -->
+<main class="main-page" id="mainPage">
 
-    <nav class="top-controls">
-      <button class="control-button" onclick="goBack()">← Back</button>
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="eyebrow">The Most Wonderful Time of the Year</p>
 
-      <button class="control-button" id="musicButton" onclick="toggleMusic()">
-        ♫ Music: OFF
-      </button>
-    </nav>
+            <h1>Christmas Party 2026</h1>
 
-    <!-- INTRO -->
-    <header class="main-header">
-      <p class="eyebrow">YOU ARE WARMLY INVITED TO</p>
+            <h2>A Celebration of Family, Love & Joy</h2>
 
-      <h1>Christmas<br>Party 2026</h1>
+            <div class="hero-line"></div>
 
-      <h2>A Celebration of Joy, Love & Togetherness</h2>
+            <p>
+                Let us gather, celebrate, and create beautiful memories
+                as we welcome another season of love and togetherness.
+            </p>
 
-      <div class="header-divider"></div>
+            <p class="hero-date">
+                DECEMBER 24, 2026 &nbsp; | &nbsp; 5:00 PM
+            </p>
+        </div>
+    </section>
 
-      <p class="header-description">
-        Let's celebrate the most wonderful time of the year!
-        Join us for a special evening filled with laughter,
-        good food, fun activities, and unforgettable memories.
-      </p>
+    <!-- INTRODUCTION -->
+    <section class="section intro-section">
+        <div class="section-inner">
+            <div class="section-heading">
+                <p class="eyebrow">A Special Invitation</p>
+                <h2>Christmas Is Better Together</h2>
+            </div>
 
-      <div class="scroll-indicator">
-        SCROLL DOWN TO EXPLORE<br>
-        ↓
-      </div>
-    </header>
+            <p class="intro-text">
+                Christmas is not just about gifts, decorations, or celebrations.
+                It is about the people who make every moment meaningful.
+                This season, let us take a moment to reconnect, laugh,
+                share stories, and celebrate the blessing of being
+                <span>one family.</span>
+                We look forward to celebrating this special day with everyone!
+            </p>
+        </div>
+    </section>
 
     <!-- EVENT DETAILS -->
-    <section class="section" id="eventDetails">
-      <p class="section-label">SAVE THE DATE</p>
-      <h2>Event Details</h2>
+    <section class="section details-section">
+        <div class="section-inner">
+            <div class="section-heading">
+                <p class="eyebrow">Save the Date</p>
+                <h2>Event Details</h2>
+                <p>Mark your calendars for our family celebration.</p>
+            </div>
 
-      <p class="section-intro">
-        Mark your calendar and get ready for a wonderful Christmas celebration!
-      </p>
+            <div class="details-grid">
 
-      <div class="event-card">
+                <div class="detail-card">
+                    <div class="detail-icon">✧</div>
+                    <h3>Date</h3>
+                    <p>December 24, 2026</p>
+                </div>
 
-        <div class="event-detail">
-          <div class="event-icon">🎄</div>
-          <h3>DATE</h3>
-          <p>December 24, 2026</p>
+                <div class="detail-card">
+                    <div class="detail-icon">◷</div>
+                    <h3>Time</h3>
+                    <p>5:00 PM</p>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-icon">⌖</div>
+                    <h3>Venue</h3>
+                    <p>Villaluna Residence</p>
+                </div>
+
+            </div>
         </div>
-
-        <div class="event-detail">
-          <div class="event-icon">🕔</div>
-          <h3>TIME</h3>
-          <p>5:00 PM</p>
-        </div>
-
-        <div class="event-detail">
-          <div class="event-icon">📍</div>
-          <h3>VENUE</h3>
-          <p>Villaluna Residence</p>
-        </div>
-
-      </div>
     </section>
 
-    <!-- MESSAGE -->
+    <!-- SPECIAL MESSAGE -->
     <section class="section message-section">
-      <p class="section-label">A SPECIAL MESSAGE</p>
-      <h2>It's the Most Wonderful Time!</h2>
+        <div class="section-inner">
+            <div class="section-heading">
+                <p class="eyebrow">A Message from the Family</p>
+                <h2>More Than Just a Celebration</h2>
+            </div>
 
-      <p class="message-quote">
-        "Christmas is not just about opening presents,
-        but about opening our hearts and sharing happiness
-        with the people who make life special."
-      </p>
-
-      <p class="message-signature">
-        LET'S MAKE THIS CHRISTMAS MEMORABLE ✨
-      </p>
+            <div class="message-box">
+                <p>
+                    No matter how busy life gets or how far we may be,
+                    Christmas reminds us that
+                    <span class="highlight">family will always be home.</span>
+                    <br><br>
+                    Let us make this celebration special with laughter,
+                    love, good food, and unforgettable memories.
+                </p>
+            </div>
+        </div>
     </section>
 
-    <!-- FUN QUESTIONS -->
+    <!-- CHRISTMAS QUESTIONS -->
     <section class="section questions-section" id="questions">
-      <p class="section-label">LET'S HAVE SOME FUN</p>
-      <h2>Christmas Questions 🎅</h2>
+        <div class="section-inner">
 
-      <p class="section-intro">
-        Think you know your Christmas trivia?
-        Answer these fun questions and see how many you can get right!
-      </p>
+            <div class="section-heading">
+                <p class="eyebrow">A Little Christmas Fun</p>
+                <h2>Christmas Questions</h2>
+                <p>Let's see how well you know Christmas!</p>
+            </div>
 
-      <div class="question-list">
+            <div class="quiz-container" id="quizContainer">
 
-        <div class="question-card" data-answer="b">
-          <p class="question-number">QUESTION 01</p>
-          <h3>What color is Santa Claus's traditional suit?</h3>
+                <div id="quizContent">
+                    <div class="quiz-progress" id="quizProgress">
+                        QUESTION 1 OF 5
+                    </div>
 
-          <div class="answer-options">
-            <button class="answer-button" data-option="a">A. Blue</button>
-            <button class="answer-button" data-option="b">B. Red</button>
-            <button class="answer-button" data-option="c">C. Green</button>
-            <button class="answer-button" data-option="d">D. Yellow</button>
-          </div>
+                    <h3 class="quiz-question" id="quizQuestion"></h3>
 
-          <p class="answer-feedback"></p>
+                    <div class="quiz-options" id="quizOptions"></div>
+
+                    <div class="quiz-feedback" id="quizFeedback"></div>
+
+                    <button
+                        class="quiz-next hidden"
+                        id="quizNext"
+                        onclick="nextQuestion()">
+                        NEXT QUESTION
+                    </button>
+                </div>
+
+                <div class="quiz-result" id="quizResult">
+                    <h3>Well Done!</h3>
+                    <p id="quizScore"></p>
+                    <p style="margin-top:15px;">
+                        Christmas is always more fun when we celebrate together!
+                    </p>
+
+                    <button class="quiz-retry" onclick="restartQuiz()">
+                        TRY AGAIN
+                    </button>
+                </div>
+
+            </div>
         </div>
-
-        <div class="question-card" data-answer="c">
-          <p class="question-number">QUESTION 02</p>
-          <h3>What do people traditionally put on top of a Christmas tree?</h3>
-
-          <div class="answer-options">
-            <button class="answer-button" data-option="a">A. Bell</button>
-            <button class="answer-button" data-option="b">B. Ribbon</button>
-            <button class="answer-button" data-option="c">C. Star</button>
-            <button class="answer-button" data-option="d">D. Candy</button>
-          </div>
-
-          <p class="answer-feedback"></p>
-        </div>
-
-        <div class="question-card" data-answer="a">
-          <p class="question-number">QUESTION 03</p>
-          <h3>Which reindeer is famous for having a red nose?</h3>
-
-          <div class="answer-options">
-            <button class="answer-button" data-option="a">A. Rudolph</button>
-            <button class="answer-button" data-option="b">B. Dasher</button>
-            <button class="answer-button" data-option="c">C. Comet</button>
-            <button class="answer-button" data-option="d">D. Cupid</button>
-          </div>
-
-          <p class="answer-feedback"></p>
-        </div>
-
-        <div class="question-card" data-answer="d">
-          <p class="question-number">QUESTION 04</p>
-          <h3>Which month do we celebrate Christmas?</h3>
-
-          <div class="answer-options">
-            <button class="answer-button" data-option="a">A. October</button>
-            <button class="answer-button" data-option="b">B. November</button>
-            <button class="answer-button" data-option="c">C. January</button>
-            <button class="answer-button" data-option="d">D. December</button>
-          </div>
-
-          <p class="answer-feedback"></p>
-        </div>
-
-        <div class="question-card" data-answer="b">
-          <p class="question-number">QUESTION 05</p>
-          <h3>What do we usually exchange during Christmas?</h3>
-
-          <div class="answer-options">
-            <button class="answer-button" data-option="a">A. Homework</button>
-            <button class="answer-button" data-option="b">B. Gifts</button>
-            <button class="answer-button" data-option="c">C. Bills</button>
-            <button class="answer-button" data-option="d">D. Shoes</button>
-          </div>
-
-          <p class="answer-feedback"></p>
-        </div>
-
-      </div>
-
-      <p class="quiz-result" id="quizResult">
-        Your score: 0 / 5
-      </p>
-
-      <button class="reset-quiz" id="resetQuiz" onclick="resetQuiz()">
-        TRY AGAIN ↻
-      </button>
     </section>
 
     <!-- REMINDERS -->
     <section class="section reminders-section" id="reminders">
-      <p class="section-label">BE PREPARED</p>
-      <h2>Christmas Reminders 🎁</h2>
+        <div class="section-inner">
 
-      <p class="section-intro">
-        A few friendly reminders to help make our celebration
-        fun, smooth, and memorable for everyone!
-      </p>
+            <div class="section-heading">
+                <p class="eyebrow">Before the Celebration</p>
+                <h2>A Few Friendly Reminders</h2>
+                <p>Let's make our family gathering extra special.</p>
+            </div>
 
-      <div class="reminder-grid">
+            <div class="reminder-grid">
 
-        <!-- THINGS TO BRING -->
-        <div class="reminder-card">
-          <h3>🎁 Things to Bring</h3>
+                <!-- THINGS TO BRING -->
+                <div class="reminder-card">
+                    <h3>🎁 Things to Bring</h3>
 
-          <div class="reminder-item">
-            <span>✦</span>
-            <p>Your exchange gift, if participating.</p>
-          </div>
+                    <ul>
+                        <li>Your exchange gift, if applicable</li>
+                        <li>Food or drinks assigned to you, if any</li>
+                        <li>Extra clothes for your comfort</li>
+                        <li>Your camera or phone for pictures</li>
+                        <li>Your biggest smile and Christmas spirit!</li>
+                    </ul>
+                </div>
 
-          <div class="reminder-item">
-            <span>✦</span>
-            <p>Yourself, your smile, and your Christmas spirit!</p>
-          </div>
+                <!-- EVENT GUIDELINES -->
+                <div class="reminder-card">
+                    <h3>✨ Event Guidelines</h3>
 
-          <div class="reminder-item">
-            <span>✦</span>
-            <p>Any personal items you may need during the event.</p>
-          </div>
+                    <ul>
+                        <li>Please arrive on time so we can enjoy every activity.</li>
+                        <li>Let's keep the venue clean and organized.</li>
+                        <li>Participate and enjoy the games and activities.</li>
+                        <li>Respect everyone and spread positive energy.</li>
+                        <li>Most importantly, let's have fun and enjoy our family time!</li>
+                    </ul>
+                </div>
 
-          <div class="reminder-item">
-            <span>✦</span>
-            <p>Optional: a camera or phone to capture memories.</p>
-          </div>
+            </div>
         </div>
-
-        <!-- GUIDELINES -->
-        <div class="reminder-card">
-          <h3>📌 Event Guidelines</h3>
-
-          <div class="reminder-item">
-            <span>✦</span>
-            <p>Please arrive on time so we can start together.</p>
-          </div>
-
-          <div class="reminder-item">
-            <span>✦</span>
-            <p>Wear your best Christmas outfit or festive attire.</p>
-          </div>
-
-          <div class="reminder-item">
-            <span>✦</span>
-            <p>Participate, have fun, and enjoy the activities!</p>
-          </div>
-
-          <div class="reminder-item">
-            <span>✦</span>
-            <p>Respect everyone and help keep the venue clean.</p>
-          </div>
-
-          <div class="reminder-item">
-            <span>✦</span>
-            <p>Most importantly, spread love and Christmas cheer!</p>
-          </div>
-        </div>
-
-      </div>
     </section>
 
-    <!-- RSVP -->
-    <section class="section rsvp-section" id="rsvp">
-      <p class="section-label">WE HOPE TO SEE YOU THERE</p>
-      <h2>Will You Be Joining Us?</h2>
+    <!-- CLOSING SECTION - NO RSVP -->
+    <section class="closing-section" id="closing">
+        <div class="closing-content">
 
-      <p class="section-intro">
-        Your presence will make this celebration even more special.
-        Let us know if you can make it!
-      </p>
+            <p class="eyebrow">A Christmas Celebration</p>
 
-      <button class="rsvp-button" onclick="showRSVP()">
-        CONFIRM ATTENDANCE ✨
-      </button>
+            <h2>See You on<br>Christmas!</h2>
+
+            <div class="closing-divider"></div>
+
+            <p class="closing-date">
+                December 24, 2026 · 5:00 PM
+            </p>
+
+            <p class="closing-venue">
+                Villaluna Residence
+            </p>
+
+            <p class="closing-message">
+                One Family. One Celebration.<br>
+                Endless Memories.
+            </p>
+
+            <p class="closing-footer">
+                Let the Christmas memories begin! 🎄
+            </p>
+
+        </div>
     </section>
 
+    <!-- FOOTER -->
     <footer>
-      <p>Made with <span>♥</span> and Christmas spirit.</p>
-      <p>See you on December 24, 2026!</p>
+        <p>
+            Made with <span>♥</span> for our family.
+        </p>
+        <p style="margin-top:8px;">
+            Christmas Party 2026 · Villaluna Family
+        </p>
     </footer>
 
-  </main>
+</main>
 
-  <!-- RSVP MODAL -->
-  <div class="modal" id="rsvpModal">
-    <div class="modal-content">
+<!-- FLOATING CONTROLS -->
+<button class="back-button hidden" id="backButton" onclick="backToCover()">
+    ← BACK
+</button>
 
-      <button class="close-modal" onclick="closeRSVP()">×</button>
+<button class="music-button hidden" id="musicButton" onclick="toggleMusic()">
+    ♫ MUSIC: OFF
+</button>
 
-      <h2>You're Invited! 🎄</h2>
-
-      <p>Please confirm your attendance below.</p>
-
-      <form class="rsvp-form" id="rsvpForm">
-
-        <div id="rsvpFields">
-          <label for="guestName">Your Name</label>
-          <input
-            type="text"
-            id="guestName"
-            placeholder="Enter your name"
-            required
-          >
-
-          <label for="attendance">Will you attend?</label>
-          <select id="attendance" required>
-            <option value="">Select your response</option>
-            <option value="Yes, I'll be there!">Yes, I'll be there!</option>
-            <option value="Sorry, I can't attend">Sorry, I can't attend</option>
-          </select>
-
-          <label for="guestMessage">Message (Optional)</label>
-          <textarea
-            id="guestMessage"
-            placeholder="Leave a message..."
-          ></textarea>
-
-          <button type="submit" class="submit-button">
-            SUBMIT RSVP
-          </button>
-        </div>
-
-        <div class="success-message" id="successMessage">
-          ✨ Thank you for responding!<br><br>
-          Your response has been recorded on this page.
-          We look forward to celebrating with you!
-        </div>
-
-      </form>
-    </div>
-  </div>
-
-  <!-- OPTIONAL BACKGROUND MUSIC -->
-  <audio id="backgroundMusic" loop>
+<audio id="backgroundMusic" loop>
     <source src="christmas-music.mp3" type="audio/mpeg">
-  </audio>
+</audio>
 
-  <script>
-    // OPEN INVITATION
-    function openInvitation() {
-      document.getElementById("coverPage").style.display = "none";
+<script>
 
-      const invitation = document.getElementById("invitationPage");
-      invitation.classList.add("active");
+/* OPEN INVITATION */
 
-      window.scrollTo({
+function openInvitation() {
+    document.getElementById("cover").style.display = "none";
+
+    const mainPage = document.getElementById("mainPage");
+    mainPage.classList.add("active");
+
+    document.getElementById("backButton").classList.remove("hidden");
+    document.getElementById("musicButton").classList.remove("hidden");
+
+    window.scrollTo({
         top: 0,
         behavior: "smooth"
-      });
-    }
+    });
+}
 
-    // BACK TO COVER
-    function goBack() {
-      document.getElementById("invitationPage").classList.remove("active");
-      document.getElementById("coverPage").style.display = "flex";
+/* BACK TO COVER */
 
-      closeRSVP();
+function backToCover() {
+    document.getElementById("mainPage").classList.remove("active");
+    document.getElementById("cover").style.display = "flex";
 
-      window.scrollTo({
+    document.getElementById("backButton").classList.add("hidden");
+    document.getElementById("musicButton").classList.add("hidden");
+
+    window.scrollTo({
         top: 0,
         behavior: "smooth"
-      });
-    }
+    });
+}
 
-    // MUSIC TOGGLE
-    let musicPlaying = false;
+/* MUSIC */
 
-    async function toggleMusic() {
-      const music = document.getElementById("backgroundMusic");
-      const button = document.getElementById("musicButton");
+const music = document.getElementById("backgroundMusic");
+const musicButton = document.getElementById("musicButton");
 
-      if (!musicPlaying) {
-        try {
-          await music.play();
-          musicPlaying = true;
-          button.textContent = "♫ Music: ON";
-        } catch (error) {
-          alert(
-            "Please add a file named christmas-music.mp3 in the same folder as index.html."
-          );
-        }
-      } else {
+let musicPlaying = false;
+
+function toggleMusic() {
+    if (!musicPlaying) {
+        music.play()
+            .then(() => {
+                musicPlaying = true;
+                musicButton.textContent = "♫ MUSIC: ON";
+            })
+            .catch(() => {
+                alert("Please make sure christmas-music.mp3 is in the same folder as index.html.");
+            });
+    } else {
         music.pause();
         musicPlaying = false;
-        button.textContent = "♫ Music: OFF";
-      }
+        musicButton.textContent = "♫ MUSIC: OFF";
     }
+}
 
-    // RSVP MODAL
-    function showRSVP() {
-      document.getElementById("rsvpModal").classList.add("active");
+/* SNOW ANIMATION */
+
+const snowContainer = document.getElementById("snowContainer");
+
+function createSnow() {
+    const snowflake = document.createElement("div");
+
+    snowflake.className = "snowflake";
+    snowflake.textContent = "❄";
+
+    snowflake.style.left = Math.random() * 100 + "%";
+    snowflake.style.fontSize = (Math.random() * 10 + 8) + "px";
+    snowflake.style.opacity = Math.random() * .6 + .2;
+
+    const duration = Math.random() * 8 + 7;
+    snowflake.style.animationDuration = duration + "s";
+
+    snowContainer.appendChild(snowflake);
+
+    setTimeout(() => {
+        snowflake.remove();
+    }, duration * 1000);
+}
+
+setInterval(createSnow, 250);
+
+/* CHRISTMAS QUIZ */
+
+const questions = [
+    {
+        question: "What date is Christmas celebrated every year?",
+        options: ["December 24", "December 25", "December 31", "January 1"],
+        answer: 1,
+        explanation: "Correct! Christmas Day is celebrated on December 25."
+    },
+    {
+        question: "What color is traditionally associated with Christmas?",
+        options: ["Purple and Pink", "Blue and Orange", "Red and Green", "Black and White"],
+        answer: 2,
+        explanation: "That's right! Red and green are classic Christmas colors."
+    },
+    {
+        question: "What do people traditionally place on top of a Christmas tree?",
+        options: ["A Star or Angel", "A Bell", "A Gift Box", "A Snowman"],
+        answer: 0,
+        explanation: "Correct! A star or angel is traditionally placed on top."
+    },
+    {
+        question: "Which character is known for delivering presents on Christmas Eve?",
+        options: ["The Easter Bunny", "Santa Claus", "The Tooth Fairy", "Jack Frost"],
+        answer: 1,
+        explanation: "Ho ho ho! Santa Claus is the correct answer."
+    },
+    {
+        question: "What is the best part of celebrating Christmas?",
+        options: ["Expensive Gifts", "Decorations Only", "Being Together with Family", "Shopping"],
+        answer: 2,
+        explanation: "Absolutely! Christmas is all about love and togetherness."
     }
+];
 
-    function closeRSVP() {
-      document.getElementById("rsvpModal").classList.remove("active");
-    }
+let currentQuestion = 0;
+let score = 0;
+let answered = false;
 
-    // CLOSE MODAL WHEN CLICKING OUTSIDE
-    document.getElementById("rsvpModal").addEventListener("click", function(event) {
-      if (event.target === this) {
-        closeRSVP();
-      }
-    });
+function loadQuestion() {
+    answered = false;
 
-    // RSVP FORM
-    document.getElementById("rsvpForm").addEventListener("submit", function(event) {
-      event.preventDefault();
+    const question = questions[currentQuestion];
 
-      const guestName = document.getElementById("guestName").value.trim();
-      const attendance = document.getElementById("attendance").value;
+    document.getElementById("quizProgress").textContent =
+        `QUESTION ${currentQuestion + 1} OF ${questions.length}`;
 
-      if (!guestName || !attendance) {
-        alert("Please complete the required fields.");
-        return;
-      }
+    document.getElementById("quizQuestion").textContent = question.question;
 
-      document.getElementById("rsvpFields").style.display = "none";
-      document.getElementById("successMessage").style.display = "block";
-    });
+    document.getElementById("quizFeedback").textContent = "";
+    document.getElementById("quizNext").classList.add("hidden");
 
-    // CHRISTMAS SNOW ANIMATION
-    function createSnow() {
-      const container = document.getElementById("snow-container");
-      const snowflakeCharacters = ["❄", "❅", "❆", "•"];
+    const optionsContainer = document.getElementById("quizOptions");
+    optionsContainer.innerHTML = "";
 
-      for (let i = 0; i < 45; i++) {
-        const snowflake = document.createElement("div");
+    question.options.forEach((option, index) => {
+        const button = document.createElement("button");
 
-        snowflake.className = "snowflake";
-        snowflake.textContent =
-          snowflakeCharacters[
-            Math.floor(Math.random() * snowflakeCharacters.length)
-          ];
+        button.className = "quiz-option";
+        button.textContent = option;
 
-        snowflake.style.left = Math.random() * 100 + "%";
-        snowflake.style.fontSize = (Math.random() * 12 + 8) + "px";
-        snowflake.style.animationDuration = (Math.random() * 8 + 7) + "s";
-        snowflake.style.animationDelay = (Math.random() * 10) + "s";
-
-        container.appendChild(snowflake);
-      }
-    }
-
-    createSnow();
-
-    // CHRISTMAS QUIZ
-    let quizScore = 0;
-    let answeredQuestions = 0;
-
-    const questionCards = document.querySelectorAll(".question-card");
-
-    questionCards.forEach((card) => {
-      const correctAnswer = card.dataset.answer;
-      const buttons = card.querySelectorAll(".answer-button");
-      const feedback = card.querySelector(".answer-feedback");
-
-      buttons.forEach((button) => {
-        button.addEventListener("click", function() {
-          if (card.dataset.answered === "true") {
-            return;
-          }
-
-          card.dataset.answered = "true";
-          answeredQuestions++;
-
-          const selectedAnswer = this.dataset.option;
-
-          buttons.forEach((optionButton) => {
-            optionButton.disabled = true;
-
-            if (optionButton.dataset.option === correctAnswer) {
-              optionButton.classList.add("correct");
-            }
-          });
-
-          if (selectedAnswer === correctAnswer) {
-            quizScore++;
-            feedback.textContent = "✓ Correct! Great job!";
-            feedback.style.color = "#b8f0c5";
-          } else {
-            this.classList.add("wrong");
-            feedback.textContent = "Not quite! The correct answer is highlighted.";
-            feedback.style.color = "#ffc1c1";
-          }
-
-          document.getElementById("quizResult").textContent =
-            "Your score: " + quizScore + " / " + questionCards.length;
-
-          if (answeredQuestions === questionCards.length) {
-            document.getElementById("resetQuiz").style.display = "inline-block";
-
-            let resultMessage = "";
-
-            if (quizScore === 5) {
-              resultMessage = " Perfect score! You're a Christmas expert! 🎅";
-            } else if (quizScore >= 3) {
-              resultMessage = " Well done! Merry Christmas! 🎄";
-            } else {
-              resultMessage = " Nice try! Keep spreading Christmas cheer! ✨";
-            }
-
-            document.getElementById("quizResult").textContent += resultMessage;
-          }
-        });
-      });
-    });
-
-    // RESET QUIZ
-    function resetQuiz() {
-      quizScore = 0;
-      answeredQuestions = 0;
-
-      questionCards.forEach((card) => {
-        card.dataset.answered = "false";
-
-        const buttons = card.querySelectorAll(".answer-button");
-        const feedback = card.querySelector(".answer-feedback");
-
-        buttons.forEach((button) => {
-          button.disabled = false;
-          button.classList.remove("correct", "wrong");
+        button.addEventListener("click", () => {
+            selectAnswer(index);
         });
 
-        feedback.textContent = "";
-      });
+        optionsContainer.appendChild(button);
+    });
+}
 
-      document.getElementById("quizResult").textContent = "Your score: 0 / 5";
-      document.getElementById("resetQuiz").style.display = "none";
+function selectAnswer(selectedIndex) {
+    if (answered) return;
+
+    answered = true;
+
+    const question = questions[currentQuestion];
+    const options = document.querySelectorAll(".quiz-option");
+    const feedback = document.getElementById("quizFeedback");
+
+    options.forEach((button, index) => {
+        button.disabled = true;
+
+        if (index === question.answer) {
+            button.classList.add("correct");
+        }
+
+        if (index === selectedIndex && selectedIndex !== question.answer) {
+            button.classList.add("wrong");
+        }
+    });
+
+    if (selectedIndex === question.answer) {
+        score++;
+        feedback.textContent = "✓ Correct! " + question.explanation;
+    } else {
+        feedback.textContent = "Not quite! " + question.explanation;
     }
-  </script>
+
+    const nextButton = document.getElementById("quizNext");
+
+    nextButton.textContent =
+        currentQuestion === questions.length - 1
+            ? "SEE MY SCORE"
+            : "NEXT QUESTION";
+
+    nextButton.classList.remove("hidden");
+}
+
+function nextQuestion() {
+    currentQuestion++;
+
+    if (currentQuestion < questions.length) {
+        loadQuestion();
+    } else {
+        showResult();
+    }
+}
+
+function showResult() {
+    document.getElementById("quizContent").style.display = "none";
+
+    const result = document.getElementById("quizResult");
+    result.style.display = "block";
+
+    document.getElementById("quizScore").textContent =
+        `You got ${score} out of ${questions.length} correct!`;
+}
+
+function restartQuiz() {
+    currentQuestion = 0;
+    score = 0;
+
+    document.getElementById("quizContent").style.display = "block";
+    document.getElementById("quizResult").style.display = "none";
+
+    loadQuestion();
+}
+
+/* INITIALIZE QUIZ */
+
+loadQuestion();
+
+</script>
 
 </body>
 </html>
