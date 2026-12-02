@@ -526,6 +526,58 @@ button {
     margin-right: 12px;
 }
 
+/* CHRISTMAS WISHLIST */
+
+.wishlist-section {
+    background:
+        radial-gradient(circle at center, rgba(123,207,193,.08), transparent 60%),
+        #071F20;
+}
+
+.wishlist-container {
+    max-width: 950px;
+    margin: auto;
+    padding: 25px;
+    border: 1px solid rgba(216,189,138,.4);
+    background: rgba(255,255,255,.025);
+}
+
+.wishlist-frame {
+    display: block;
+    width: 100%;
+    height: 550px;
+    border: 1px solid rgba(123,207,193,.25);
+    background: #F3F8F5;
+}
+
+.wishlist-note {
+    color: var(--muted);
+    font-size: 18px;
+    margin-top: 20px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.wishlist-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 35px;
+    background: var(--gold);
+    border: 1px solid var(--gold);
+    color: var(--darkest-teal);
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.wishlist-button:hover {
+    background: transparent;
+    color: var(--gold);
+    transform: translateY(-3px);
+}
+
 /* CLOSING SECTION */
 
 .closing-section {
@@ -680,6 +732,19 @@ footer span {
 
     .message-box p {
         font-size: 21px;
+    }
+
+    .wishlist-container {
+        padding: 12px;
+    }
+
+    .wishlist-frame {
+        height: 450px;
+    }
+
+    .wishlist-button {
+        padding: 13px 22px;
+        font-size: 11px;
     }
 
     .back-button,
@@ -888,7 +953,6 @@ footer span {
 
             <div class="reminder-grid">
 
-                <!-- THINGS TO BRING -->
                 <div class="reminder-card">
                     <h3>🎁 Things to Bring</h3>
 
@@ -901,7 +965,6 @@ footer span {
                     </ul>
                 </div>
 
-                <!-- EVENT GUIDELINES -->
                 <div class="reminder-card">
                     <h3>✨ Event Guidelines</h3>
 
@@ -912,6 +975,43 @@ footer span {
                         <li>Respect everyone and spread positive energy.</li>
                         <li>Most importantly, let's have fun and enjoy our family time!</li>
                     </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CHRISTMAS WISHLIST -->
+    <section class="section wishlist-section" id="wishlist">
+        <div class="section-inner">
+
+            <div class="section-heading">
+                <p class="eyebrow">A Little Christmas Surprise</p>
+                <h2>Christmas Wishlist 🎁</h2>
+                <p>Something special we would love to receive this Christmas!</p>
+            </div>
+
+            <div class="wishlist-container">
+
+                <iframe
+                    class="wishlist-frame"
+                    src="https://docs.google.com/spreadsheets/d/1wORbZkW_Em_RwZgIL3jhnKixJvKGL5-bTnJ9B2qI6kc/preview?usp=sharing"
+                    title="Villaluna Family Christmas Wishlist"
+                    loading="lazy">
+                </iframe>
+
+                <p class="wishlist-note">
+                    Take a look at our Christmas Wishlist!
+                </p>
+
+                <div style="text-align:center;">
+                    <a
+                        class="wishlist-button"
+                        href="https://docs.google.com/spreadsheets/d/1wORbZkW_Em_RwZgIL3jhnKixJvKGL5-bTnJ9B2qI6kc/edit?usp=sharing"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        🎁 VIEW FULL WISHLIST
+                    </a>
                 </div>
 
             </div>
